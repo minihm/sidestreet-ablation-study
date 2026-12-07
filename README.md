@@ -45,7 +45,7 @@ docs/FREEZE.md is the pre-registration as committed on 2026-09-25 at commit 373c
 
 Its references to internal planning files point at documents not included here.
 
-Frozen in advance: the nine-arm set, the strict arm's context assignment as a resolved table, what counts as a good answer, the stability gate at mean split-half Jaccard 0.70 and median 0.90, runs per arm, the pairing plan, the analysis code, and the cost ceiling.
+Frozen in advance: the arm set, 8 arms (amendment 1 split one of them in 2, giving the 9 measured here), the strict arm's context assignment as a resolved table, what counts as a good answer, the stability gate at mean split-half Jaccard 0.70 and median 0.90, runs per arm, the pairing plan, the analysis code, and the cost ceiling.
 
 **Five amendments are appended in docs/FREEZE_AMENDED.md, each dated with its reason. Two record that arms specified in the freeze would not have measured what they claimed, and one records that a figure inside the freeze was computed on the defective identifier and had to be recomputed after it had already been published as this study's headline.** That is the strongest evidence here that the pre-registration was real rather than ceremonial: a freeze that is never amended proves nothing about whether anyone was checking it. One arm leaked 15.8% of venues through a code path introduced one commit after the filter it was restoring. Another was a no-op as specified. Both were caught by verifying each arm's output before running it, and neither would have been caught by a passing test.
 
