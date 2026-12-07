@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Human spot-check</title>
+<style>
+  :root{color-scheme:light dark;
+    --bg:#faf9f7; --fg:#1a1a1a; --mut:#6b6b6b; --line:#e2e0dc; --card:#fff;
+    --accent:#2f5d50; --accentfg:#fff; --warn:#8a5a00;}
+  @media (prefers-color-scheme:dark){:root{
+    --bg:#15161a; --fg:#ececed; --mut:#9a9a9f; --line:#2c2e35; --card:#1d1f25;
+    --accent:#6fae9b; --accentfg:#10211c; --warn:#d9a94a;}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);
+    font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+  .wrap{max-width:720px;margin:0 auto;padding:24px 18px 64px}
+  h1{font-size:19px;margin:0 0 2px;letter-spacing:-.01em}
+  .sub{color:var(--mut);font-size:13px;margin:0 0 20px}
+  .bar{height:4px;background:var(--line);border-radius:3px;overflow:hidden;margin:0 0 22px}
+  .bar>i{display:block;height:100%;background:var(--accent);width:0;transition:width .2s}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+  .meta{display:flex;justify-content:space-between;align-items:baseline;
+    color:var(--mut);font-size:12px;margin-bottom:10px}
+  .q{font-size:17px;font-weight:600;margin:0 0 14px;letter-spacing:-.01em}
+  ol{margin:0 0 4px;padding-left:22px}
+  ol li{padding:1px 0;color:var(--fg)}
+  ol li.ev{color:var(--mut)}
+  .ask{font-size:13px;color:var(--mut);margin:16px 0 8px}
+  .scale{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+  .scale button{appearance:none;cursor:pointer;background:var(--card);color:var(--fg);
+    border:1px solid var(--line);border-radius:9px;padding:11px 4px 9px;
+    font:inherit;font-weight:600;display:flex;flex-direction:column;gap:3px;align-items:center}
+  .scale button span{font-weight:400;font-size:10.5px;color:var(--mut);line-height:1.25;text-align:center}
+  .scale button:hover{border-color:var(--accent)}
+  .scale button[aria-pressed=true]{background:var(--accent);color:var(--accentfg);border-color:var(--accent)}
+  .scale button[aria-pressed=true] span{color:var(--accentfg);opacity:.85}
+  .line{border-top:1px dashed var(--line);margin:14px 0 0;padding-top:10px;
+    font-size:12px;color:var(--warn)}
+  .nav{display:flex;gap:10px;align-items:center;margin-top:18px}
+  .nav button{appearance:none;cursor:pointer;font:inherit;padding:9px 16px;border-radius:9px;
+    border:1px solid var(--line);background:var(--card);color:var(--fg)}
+  .nav button:disabled{opacity:.4;cursor:default}
+  .nav .sp{flex:1}
+  .done{display:none}
+  .done.on{display:block}
+  textarea{width:100%;min-height:160px;margin-top:12px;padding:10px;border-radius:9px;
+    border:1px solid var(--line);background:var(--bg);color:var(--fg);
+    font:12px/1.45 ui-monospace,SFMono-Regular,Menlo,monospace}
+  .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+  .row button{appearance:none;cursor:pointer;font:inherit;padding:9px 16px;border-radius:9px;
+    border:1px solid var(--accent);background:var(--accent);color:var(--accentfg);font-weight:600}
+  .row button.alt{background:var(--card);color:var(--fg);border-color:var(--line);font-weight:400}
+  code{background:var(--line);padding:1px 5px;border-radius:4px;font-size:12px}
+  .hint{color:var(--mut);font-size:12px;margin-top:14px}
+</style></head><body><div class="wrap">
+
+<h1>Human spot-check</h1>
+<p class="sub">30 items, blind. Does each list answer what the user asked? Keys <code>1</code>&ndash;<code>5</code> work.</p>
+<div class="bar"><i id="pi"></i></div>
+
+<div id="view">
+  <div class="card">
+    <div class="meta"><span id="ct"></span><span id="st"></span></div>
+    <p class="q" id="qt"></p>
+    <ol id="rs"></ol>
+    <p class="ask">How well does this list answer the query?</p>
+    <div class="scale" id="sc">
+      <button data-v="1">1<span>wrong category</span></button>
+      <button data-v="2">2<span>substantially wrong</span></button>
+      <button data-v="3">3<span>real mismatches</span></button>
+      <button data-v="4">4<span>mostly sensible</span></button>
+      <button data-v="5">5<span>all sensible</span></button>
+    </div>
+    <div class="line">The 3 versus 4 line is the one that decides the study&rsquo;s metric.</div>
+  </div>
+  <div class="nav">
+    <button id="bk">Back</button><span class="sp"></span>
+    <button id="sk">Skip</button>
+  </div>
+  <p class="hint">Progress saves in this browser, so you can close the tab and come back.</p>
+</div>
+
+<div class="done" id="dn">
+  <div class="card">
+    <p class="q">All 30 scored</p>
+    <p class="sub" id="dsum"></p>
+    <div class="row">
+      <button id="dl">Download spotcheck_human.json</button>
+      <button class="alt" id="cp">Copy JSON</button>
+      <button class="alt" id="re">Review from start</button>
+    </div>
+    <textarea id="out" readonly></textarea>
+    <p class="hint">Save the file anywhere, or paste the JSON into the chat. Either works.</p>
+  </div>
+</div>
+
+<script>
+const ITEMS = [{"k": 0, "query": "wine bars hayes valley", "results": ["Birba", "Hotel Biron"]}, {"k": 1, "query": "happy hour in the financial district", "results": ["Cafe Terminus", "The Treasury", "The Caviar Docks", "Tsar Nicoulai Caviar Café"]}, {"k": 2, "query": "dim sum chinatown", "results": ["R & G Lounge", "Hunan House", "Golden Dragon Restaurant", "Chinatown Restaurant", "The Garden Restaurant"]}, {"k": 3, "query": "place like Tartine", "results": ["New Taraval Cafe", "Cassava", "Caffe Greco", "Chloe's Cafe", "Mercury Cafe", "Alamo Square Cafe", "Cafe Enchante", "Caffe Central"]}, {"k": 4, "query": "wine bars hayes valley", "results": ["Birba", "Hotel Biron"]}, {"k": 5, "query": "something like Nopa", "results": ["Jake's Steaks", "Rich Table", "Toy Soldier", "The Morris", "Lazy Bear", "Birdsong", "Roxanne Cafe", "Minnie Bell's Soul Movement", "Eclipse Kitchen and Bar"]}, {"k": 6, "query": "ramen places mission", "results": ["Ramenwell"]}, {"k": 7, "query": "restrants near dolores park", "results": ["Dolores Park Cafe", "Hi Tops San Francisco", "El Techo", "Barberio Osteria", "Reem's California Mission", "Salmon Bar", "Curio", "Base Camp"]}, {"k": 8, "query": "rooftop bar with great views", "results": ["KAIYŌ Rooftop", "Starlite", "Martuni's", "Hi Tops San Francisco", "Top of the Mark", "Roof To Bank", "Biscuits & Blues", "Prizefighter"]}, {"k": 9, "query": "Nopa restaurant", "results": ["Nopa", "Nopalito", "Minnie Bell's Soul Movement", "Reem's California Mission", "Los Panchos Restaurant"]}, {"k": 10, "query": "rooftop bar with great views", "results": ["KAIYŌ Rooftop", "Martuni's", "Hi Tops San Francisco", "Starlite", "Top of the Mark", "Roof To Bank", "Biscuits & Blues"]}, {"k": 11, "query": "live music tonight", "results": ["Mr. Tipple's Recording Studio", "Spreckles Temple Of Music Golden Gate Park", "General Ulysses Simpson Grant (1822-1885)", "Sphinx", "Sigmund Stern Grove", "S. F. Comedy Showcase [event]", "Goldenvoice Presents <DJ lineup, 4 artists> - Ages 21+ [event]", "<musician name> [event]", "Really Funny Comedians (Who Happen to Be Women) w/ <comedian name> [event]", "Musical Cafe: Songs from New Musicals [event]"]}, {"k": 12, "query": "good vibes only sf", "results": ["Swan Oyster Depot", "Aiso", "Marin Headlands", "Ambrosia Bakery", "Good Luck Dim Sum", "Nopa", "Hi Tops San Francisco", "Maru Sushi", "La Taqueria", "Chica"]}, {"k": 13, "query": "happy hour in the financial district", "results": ["Cafe Terminus", "The Treasury", "The Caviar Docks", "Tsar Nicoulai Caviar Café"]}, {"k": 14, "query": "kid friendly restaurants sf", "results": ["Naan N Curry", "Rad Radish", "Just For You Cafe", "Darren's Cafe", "Gurung Kitchen", "Yemen Kitchen", "Big Joe's", "The Oak Room Restaurant", "Rays Pizzaria and Grill"]}, {"k": 15, "query": "places with outdoor seating mission", "results": ["Casements Bar", "Mothership", "The Sycamore", "Asiento", "Prubechu"]}, {"k": 16, "query": "things to do in the mission", "results": ["Penny Roma", "La Taqueria", "Old Jerusalem Restaurant", "The Morris", "Flour + Water", "Lazy Bear", "Mission Bar", "Hi Tops San Francisco", "Mission Street Oyster Bar", "Sons & Daughters"]}, {"k": 17, "query": "rooftop bar with great views", "results": ["KAIYŌ Rooftop", "Martuni's", "Hi Tops San Francisco", "Starlite", "Top of the Mark", "Roof To Bank", "Biscuits & Blues"]}, {"k": 18, "query": "top brunch spots sf", "results": ["The Bird", "Chica", "The Morning Fix", "Bini's Kitchen", "Wildseed", "Pork Store Cafe", "The Peach", "Bini's Kitchen", "Farmhouse Kitchen Thai Cuisine", "Dirty Habit"]}, {"k": 19, "query": "Nopa restaurant", "results": ["Nopa", "Nopalito", "Minnie Bell's Soul Movement", "Reem's California Mission", "Los Panchos Restaurant"]}, {"k": 20, "query": "place like Tartine", "results": ["New Taraval Cafe", "Chloe's Cafe", "Precita Park Cafe and Grill", "Simple Pleasures Cafe", "Sutter Cafe"]}, {"k": 21, "query": "hiking trails near sf", "results": ["Lower Great Highway", "Ocean Beach Trail", "16th Avenue Tiled Steps", "Greenwich Steps", "Interior Greenbelt"]}, {"k": 22, "query": "rooftop bar with great views", "results": ["KAIYŌ Rooftop", "Starlite", "Top of the Mark", "Roof To Bank", "Biscuits & Blues", "Prizefighter"]}, {"k": 23, "query": "dim sum chinatown", "results": ["Hunan House", "Golden Dragon Restaurant", "R & G Lounge", "Snow Garden", "Chinatown Restaurant"]}, {"k": 24, "query": "rooftop bar with great views", "results": ["KAIYŌ Rooftop", "Starlite", "Top of the Mark", "Roof To Bank", "Biscuits & Blues", "Prizefighter"]}, {"k": 25, "query": "places with outdoor seating mission", "results": ["Good Good Culture Club", "Prubechu", "El Techo", "Healthyish Republic", "Barberio Osteria"]}, {"k": 26, "query": "El Farolito taqueria", "results": ["El Farolito", "Taquería El Farolito", "La Taqueria", "Taqueria Cancun", "Taqueria El Farolito"]}, {"k": 27, "query": "cocktail bars in soma", "results": ["KAIYŌ Rooftop", "Cat Club", "Thriller Social Club", "Executive Order Bar & Lounge", "Bloodhound"]}, {"k": 28, "query": "coffee shop with wifi to work", "results": ["Maxfield's House of Caffeine", "Another Cafe", "Alamo Square Cafe", "Cafe XO", "Blue Bottle Coffee", "Hardware Coffee Co.", "Bernie's Cafe", "Rise & Grind Coffee and Tea", "Blue Bottle Coffee", "Blue Bottle Coffee"]}, {"k": 29, "query": "top brunch spots sf", "results": ["The Bird", "New Taraval Cafe", "Chica", "Wildseed", "Just For You Cafe", "The Peach", "Pork Store Cafe", "Bini's Kitchen", "Yemen Kitchen", "Kalaches"]}];
+const KEY = "spotcheck_v1";
+let scores = {};
+try { scores = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e) { scores = {}; }
+let i = 0;
+const $ = id => document.getElementById(id);
+
+function firstUnscored(){
+  for (let n=0; n<ITEMS.length; n++) if (scores[ITEMS[n].k] === undefined) return n;
+  return ITEMS.length;
+}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(scores)); } catch(e) {} }
+
+function render(){
+  const n = Object.keys(scores).length;
+  $("pi").style.width = (100*n/ITEMS.length) + "%";
+  if (i >= ITEMS.length){ finish(); return; }
+  $("view").hidden = false; $("dn").classList.remove("on");
+  const it = ITEMS[i];
+  $("ct").textContent = "Item " + (i+1) + " of " + ITEMS.length;
+  $("st").textContent = n + " scored";
+  $("qt").textContent = "\u201c" + it.query + "\u201d";
+  const ol = $("rs"); ol.textContent = "";
+  it.results.forEach(r => {
+    const li = document.createElement("li");
+    const ev = / \[event\]$/.test(r);
+    li.textContent = ev ? r.replace(/ \[event\]$/, "") + "  (event)" : r;
+    if (ev) li.className = "ev";
+    ol.appendChild(li);
+  });
+  [...$("sc").children].forEach(b =>
+    b.setAttribute("aria-pressed", String(scores[it.k] === Number(b.dataset.v))));
+  $("bk").disabled = i === 0;
+}
+function finish(){
+  $("view").hidden = true; $("dn").classList.add("on");
+  const payload = ITEMS.map(it => ({k: it.k, score: scores[it.k] ?? null}));
+  const vals = payload.filter(p => p.score !== null).map(p => p.score);
+  const mean = vals.length ? (vals.reduce((a,b)=>a+b,0)/vals.length).toFixed(2) : "0";
+  const good = vals.filter(v => v >= 4).length;
+  $("dsum").textContent = vals.length + " scored, mean " + mean +
+    ", " + good + " rated good (4 or 5), " + (vals.length-good) + " not good.";
+  $("out").value = JSON.stringify(payload);
+}
+$("sc").addEventListener("click", e => {
+  const b = e.target.closest("button[data-v]"); if (!b) return;
+  scores[ITEMS[i].k] = Number(b.dataset.v); save(); i++; render();
+});
+$("bk").onclick = () => { if (i>0){ i--; render(); } };
+$("sk").onclick = () => { i++; render(); };
+$("re").onclick = () => { i = 0; render(); };
+$("cp").onclick = async () => {
+  try { await navigator.clipboard.writeText($("out").value); $("cp").textContent = "Copied"; }
+  catch(e) { $("out").select(); }
+};
+$("dl").onclick = () => {
+  const blob = new Blob([$("out").value], {type:"application/json"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob); a.download = "spotcheck_human.json";
+  document.body.appendChild(a); a.click(); a.remove();
+};
+document.addEventListener("keydown", e => {
+  if (e.key >= "1" && e.key <= "5" && i < ITEMS.length){
+    scores[ITEMS[i].k] = Number(e.key); save(); i++; render();
+  } else if (e.key === "ArrowLeft" && i > 0){ i--; render(); }
+  else if (e.key === "ArrowRight"){ i++; render(); }
+});
+i = firstUnscored();
+render();
+</script></div></body></html>

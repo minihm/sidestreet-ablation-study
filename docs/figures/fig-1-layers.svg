@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="462" viewBox="0 52 720 462">
+<style>
+text{font-family:var(--font-mono,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace)}
+.ink{fill:var(--ink,#1f2328)}
+.muted{fill:var(--ink-muted,#59636e)}
+.acc{fill:var(--accent,#9a3412)}
+.s-ink{stroke:var(--ink,#1f2328)}
+.s-muted{stroke:var(--ink-muted,#59636e)}
+.s-line{stroke:var(--line,#d1d9e0)}
+.s-acc{stroke:var(--accent,#9a3412)}
+</style>
+<text x="38" y="70" font-size="11" class="muted">query in</text>
+<path d="M100 66 L124 66" class="s-muted" stroke-width="1.4" marker-end="url(#a)"/>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" class="muted"/></marker></defs>
+<rect x="38" y="86" width="392" height="48" rx="5" fill="none" class="s-line"/>
+<text x="52" y="106" font-size="12.5" font-weight="600" class="ink">Query interpretation</text>
+<text x="52" y="123" font-size="10.5" class="muted">one model call parses the query into structured fields</text>
+<path d="M234.0 134 L234.0 146" class="s-line" stroke-width="1.4"/>
+<path d="M434 110.0 L456 110.0" class="s-ink" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="462" y="108.0" font-size="11.5" font-weight="600" class="ink">A5</text>
+<rect x="38" y="146" width="392" height="48" rx="5" fill="none" class="s-line"/>
+<text x="52" y="166" font-size="12.5" font-weight="600" class="ink">Routing</text>
+<text x="52" y="183" font-size="10.5" class="muted">name matching, or contextual matching</text>
+<path d="M234.0 194 L234.0 206" class="s-line" stroke-width="1.4"/>
+<rect x="38" y="206" width="392" height="48" rx="5" fill="none" class="s-line"/>
+<text x="52" y="226" font-size="12.5" font-weight="600" class="ink">SQL hard filter</text>
+<text x="52" y="243" font-size="10.5" class="muted">structural and Google-sourced constraints only</text>
+<path d="M234.0 254 L234.0 266" class="s-line" stroke-width="1.4"/>
+<path d="M434 230.0 L456 230.0" class="s-ink" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="462" y="228.0" font-size="11.5" font-weight="600" class="ink">A3</text>
+<rect x="38" y="266" width="392" height="48" rx="5" fill="none" class="s-line"/>
+<text x="52" y="286" font-size="12.5" font-weight="600" class="ink">Semantic matching</text>
+<text x="52" y="303" font-size="10.5" class="muted">embedding similarity, plus content-native expansion</text>
+<path d="M234.0 314 L234.0 326" class="s-line" stroke-width="1.4"/>
+<path d="M434 290.0 L456 290.0" class="s-ink" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="462" y="288.0" font-size="11.5" font-weight="600" class="ink">A4</text>
+<rect x="38" y="326" width="392" height="48" rx="5" fill="none" class="s-line"/>
+<text x="52" y="346" font-size="12.5" font-weight="600" class="ink">Cluster layer</text>
+<text x="52" y="363" font-size="10.5" class="muted">membership scoring and a 1.15x boost</text>
+<path d="M234.0 374 L234.0 386" class="s-line" stroke-width="1.4"/>
+<path d="M434 350.0 L456 350.0" class="s-ink" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="462" y="348.0" font-size="11.5" font-weight="600" class="ink">A7</text>
+<rect x="38" y="386" width="392" height="48" rx="5" fill="none" class="s-line"/>
+<text x="52" y="406" font-size="12.5" font-weight="600" class="ink">L3 scoring and re-sort</text>
+<text x="52" y="423" font-size="10.5" class="muted">18 blend variants, then 10 multipliers</text>
+<path d="M434 410.0 L456 410.0" class="s-ink" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="462" y="408.0" font-size="11.5" font-weight="600" class="ink">A6</text>
+<text x="38" y="452" font-size="11" class="muted">ranked venues out</text>
+<line x1="38" y1="468" x2="696" y2="468" class="s-line"/>
+<text x="38" y="488" font-size="11" class="muted">Two further arms are not single cuts: A1a and A1b restore a removed filter,</text>
+<text x="38" y="504" font-size="11" class="muted">A2 replaces the whole stack with one model call.</text>
+</svg>

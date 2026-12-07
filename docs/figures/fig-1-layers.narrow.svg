@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="593" viewBox="0 0 320 593" role="img" aria-labelledby="fig1-narrow-t fig1-narrow-d">
+<title id="fig1-narrow-t">The layer stack, and where each arm cuts</title>
+<desc id="fig1-narrow-d">Diagram of the engine's six layers in query order: Query interpretation, removed by A5; Routing, not cut by a single arm; SQL hard filter, removed by A3; Semantic matching, removed by A4; Cluster layer, removed by A7; L3 scoring and re-sort, removed by A6. Two further arms are not single cuts: A1a and A1b restore a removed filter, A2 replaces the whole stack with one model call. The diagram plots no data.</desc>
+<style>
+text{font-size:13px}
+text{font-family:var(--font-mono,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace)}
+.ink{fill:var(--ink,#1d1c1a)}
+.muted{fill:var(--ink-muted,#55524c)}
+.acc{fill:var(--accent,#8e3041)}
+.s-ink{stroke:var(--ink,#1d1c1a)}
+.s-muted{stroke:var(--ink-muted,#55524c)}
+.s-line{stroke:var(--line,#dfddd7)}
+.s-acc{stroke:var(--accent,#8e3041)}
+</style>
+<defs><marker id="fig1-narrow-arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" class="muted"/></marker></defs>
+<text x="8.0" y="18.0" class="muted">query in</text>
+<path d="M78.4 13.5 L102.4 13.5" class="s-muted" stroke-width="1.4" marker-end="url(#fig1-narrow-arrow)"/>
+<rect x="8" y="32" width="262" height="64" rx="5" fill="none" class="s-line"/>
+<text x="22.0" y="52.0" class="ink" font-weight="600">Query interpretation</text>
+<text x="22.0" y="70.0" class="muted">one model call parses the</text>
+<text x="22.0" y="87.0" class="muted">query into structured fields</text>
+<path d="M274 56 L292 56" class="s-ink" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="298.0" y="60.5" class="ink" font-weight="600">A5</text>
+<path d="M139.0 96 L139.0 108" class="s-line" stroke-width="1.4"/>
+<rect x="8" y="108" width="262" height="64" rx="5" fill="none" class="s-line"/>
+<text x="22.0" y="128.0" class="ink" font-weight="600">Routing</text>
+<text x="22.0" y="146.0" class="muted">name matching, or contextual</text>
+<text x="22.0" y="163.0" class="muted">matching</text>
+<path d="M139.0 172 L139.0 184" class="s-line" stroke-width="1.4"/>
+<rect x="8" y="184" width="262" height="64" rx="5" fill="none" class="s-line"/>
+<text x="22.0" y="204.0" class="ink" font-weight="600">SQL hard filter</text>
+<text x="22.0" y="222.0" class="muted">structural and Google-sourced</text>
+<text x="22.0" y="239.0" class="muted">constraints only</text>
+<path d="M274 208 L292 208" class="s-ink" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="298.0" y="212.5" class="ink" font-weight="600">A3</text>
+<path d="M139.0 248 L139.0 260" class="s-line" stroke-width="1.4"/>
+<rect x="8" y="260" width="262" height="64" rx="5" fill="none" class="s-line"/>
+<text x="22.0" y="280.0" class="ink" font-weight="600">Semantic matching</text>
+<text x="22.0" y="298.0" class="muted">embedding similarity, plus</text>
+<text x="22.0" y="315.0" class="muted">content-native expansion</text>
+<path d="M274 284 L292 284" class="s-ink" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="298.0" y="288.5" class="ink" font-weight="600">A4</text>
+<path d="M139.0 324 L139.0 336" class="s-line" stroke-width="1.4"/>
+<rect x="8" y="336" width="262" height="64" rx="5" fill="none" class="s-line"/>
+<text x="22.0" y="356.0" class="ink" font-weight="600">Cluster layer</text>
+<text x="22.0" y="374.0" class="muted">membership scoring and a 1.15x</text>
+<text x="22.0" y="391.0" class="muted">boost</text>
+<path d="M274 360 L292 360" class="s-ink" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="298.0" y="364.5" class="ink" font-weight="600">A7</text>
+<path d="M139.0 400 L139.0 412" class="s-line" stroke-width="1.4"/>
+<rect x="8" y="412" width="262" height="64" rx="5" fill="none" class="s-line"/>
+<text x="22.0" y="432.0" class="ink" font-weight="600">L3 scoring and re-sort</text>
+<text x="22.0" y="450.0" class="muted">18 blend variants, then 10</text>
+<text x="22.0" y="467.0" class="muted">multipliers</text>
+<path d="M274 436 L292 436" class="s-ink" stroke-width="1.6" stroke-dasharray="3 3"/>
+<text x="298.0" y="440.5" class="ink" font-weight="600">A6</text>
+<text x="8.0" y="496.0" class="muted">ranked venues out</text>
+<line x1="8" y1="512" x2="312" y2="512" class="s-line"/>
+<text x="8.0" y="532.0" class="muted">Two further arms are not single cuts:</text>
+<text x="8.0" y="549.0" class="muted">A1a and A1b restore a removed filter,</text>
+<text x="8.0" y="566.0" class="muted">A2 replaces the whole stack with one</text>
+<text x="8.0" y="583.0" class="muted">model call.</text>
+</svg>

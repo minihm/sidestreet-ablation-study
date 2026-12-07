@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="537" viewBox="0 0 320 537" role="img" aria-labelledby="fig3-narrow-t fig3-narrow-d">
+<title id="fig3-narrow-t">Share of good answers lost when one layer is removed, per arm, with 95% intervals over queries</title>
+<desc id="fig3-narrow-d">Dot-and-whisker chart, one row per arm, of the share of 186 good answers made unreachable, with 95% query-bootstrap intervals. A0 baseline, 0 by definition; A7 cluster layer 11.3% [4.5, 20.0] ungated; A1a strict filter restored 16.7% [8.0, 26.6] passed; A3 SQL hard filter 39.8% [27.4, 53.7] ungated; A4 semantic matching 44.1% [30.4, 57.4] ungated; A6 L3 scoring and re-sort 51.6% [39.2, 63.6] ungated; A5 query interpretation 69.4% [52.8, 84.5] ungated; A2 single pass over index 87.1% [79.5, 93.4] ungated; A1b not compared, it failed the stability gate.</desc>
+<style>
+text{font-size:13px}
+text{font-family:var(--font-mono,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace)}
+.ink{fill:var(--ink,#1d1c1a)}
+.muted{fill:var(--ink-muted,#55524c)}
+.acc{fill:var(--accent,#8e3041)}
+.s-ink{stroke:var(--ink,#1d1c1a)}
+.s-muted{stroke:var(--ink-muted,#55524c)}
+.s-line{stroke:var(--line,#dfddd7)}
+.s-acc{stroke:var(--accent,#8e3041)}
+</style>
+<text x="8.0" y="22.0" class="ink">A0  baseline</text>
+<line x1="16.0" y1="43" x2="16.0" y2="61" class="s-line" stroke-width="1"/>
+<line x1="72.8" y1="43" x2="72.8" y2="61" class="s-line" stroke-width="1"/>
+<line x1="129.6" y1="43" x2="129.6" y2="61" class="s-line" stroke-width="1"/>
+<line x1="186.4" y1="43" x2="186.4" y2="61" class="s-line" stroke-width="1"/>
+<line x1="243.2" y1="43" x2="243.2" y2="61" class="s-line" stroke-width="1"/>
+<line x1="300.0" y1="43" x2="300.0" y2="61" class="s-line" stroke-width="1"/>
+<text x="8.0" y="39.0" class="muted">0 by definition</text>
+<circle cx="16.0" cy="52.0" r="4" class="muted"><title>A0 baseline: 0 by definition</title></circle>
+<text x="8.0" y="74.0" class="ink">A7  cluster layer</text>
+<line x1="16.0" y1="95" x2="16.0" y2="113" class="s-line" stroke-width="1"/>
+<line x1="72.8" y1="95" x2="72.8" y2="113" class="s-line" stroke-width="1"/>
+<line x1="129.6" y1="95" x2="129.6" y2="113" class="s-line" stroke-width="1"/>
+<line x1="186.4" y1="95" x2="186.4" y2="113" class="s-line" stroke-width="1"/>
+<line x1="243.2" y1="95" x2="243.2" y2="113" class="s-line" stroke-width="1"/>
+<line x1="300.0" y1="95" x2="300.0" y2="113" class="s-line" stroke-width="1"/>
+<text x="8.0" y="91.0" class="muted">11.3% [4.5, 20.0] ungated</text>
+<g class="mark"><title>A7 cluster layer: 11.3% of the 186 good answers unreachable, 95% interval 4.5 to 20.0, ungated</title>
+<line x1="28.7" y1="104.0" x2="72.8" y2="104.0" class="s-ink" stroke-width="1.5"/>
+<line x1="28.7" y1="99.0" x2="28.7" y2="109.0" class="s-ink" stroke-width="1.5"/>
+<line x1="72.8" y1="99.0" x2="72.8" y2="109.0" class="s-ink" stroke-width="1.5"/>
+<circle cx="48.1" cy="104.0" r="4.5" class="ink"/></g>
+<text x="8.0" y="126.0" class="ink">A1a strict filter restored</text>
+<line x1="16.0" y1="147" x2="16.0" y2="165" class="s-line" stroke-width="1"/>
+<line x1="72.8" y1="147" x2="72.8" y2="165" class="s-line" stroke-width="1"/>
+<line x1="129.6" y1="147" x2="129.6" y2="165" class="s-line" stroke-width="1"/>
+<line x1="186.4" y1="147" x2="186.4" y2="165" class="s-line" stroke-width="1"/>
+<line x1="243.2" y1="147" x2="243.2" y2="165" class="s-line" stroke-width="1"/>
+<line x1="300.0" y1="147" x2="300.0" y2="165" class="s-line" stroke-width="1"/>
+<text x="8.0" y="143.0" class="ink">16.7% [8.0, 26.6] passed</text>
+<g class="mark"><title>A1a strict filter restored: 16.7% of the 186 good answers unreachable, 95% interval 8.0 to 26.6, passed</title>
+<line x1="38.9" y1="156.0" x2="91.6" y2="156.0" class="s-ink" stroke-width="1.5"/>
+<line x1="38.9" y1="151.0" x2="38.9" y2="161.0" class="s-ink" stroke-width="1.5"/>
+<line x1="91.6" y1="151.0" x2="91.6" y2="161.0" class="s-ink" stroke-width="1.5"/>
+<circle cx="63.3" cy="156.0" r="4.5" class="ink"/></g>
+<text x="8.0" y="178.0" class="ink">A3  SQL hard filter</text>
+<line x1="16.0" y1="199" x2="16.0" y2="217" class="s-line" stroke-width="1"/>
+<line x1="72.8" y1="199" x2="72.8" y2="217" class="s-line" stroke-width="1"/>
+<line x1="129.6" y1="199" x2="129.6" y2="217" class="s-line" stroke-width="1"/>
+<line x1="186.4" y1="199" x2="186.4" y2="217" class="s-line" stroke-width="1"/>
+<line x1="243.2" y1="199" x2="243.2" y2="217" class="s-line" stroke-width="1"/>
+<line x1="300.0" y1="199" x2="300.0" y2="217" class="s-line" stroke-width="1"/>
+<text x="8.0" y="195.0" class="muted">39.8% [27.4, 53.7] ungated</text>
+<g class="mark"><title>A3 SQL hard filter: 39.8% of the 186 good answers unreachable, 95% interval 27.4 to 53.7, ungated</title>
+<line x1="93.9" y1="208.0" x2="168.4" y2="208.0" class="s-ink" stroke-width="1.5"/>
+<line x1="93.9" y1="203.0" x2="93.9" y2="213.0" class="s-ink" stroke-width="1.5"/>
+<line x1="168.4" y1="203.0" x2="168.4" y2="213.0" class="s-ink" stroke-width="1.5"/>
+<circle cx="129.0" cy="208.0" r="4.5" class="ink"/></g>
+<text x="8.0" y="230.0" class="ink">A4  semantic matching</text>
+<line x1="16.0" y1="251" x2="16.0" y2="269" class="s-line" stroke-width="1"/>
+<line x1="72.8" y1="251" x2="72.8" y2="269" class="s-line" stroke-width="1"/>
+<line x1="129.6" y1="251" x2="129.6" y2="269" class="s-line" stroke-width="1"/>
+<line x1="186.4" y1="251" x2="186.4" y2="269" class="s-line" stroke-width="1"/>
+<line x1="243.2" y1="251" x2="243.2" y2="269" class="s-line" stroke-width="1"/>
+<line x1="300.0" y1="251" x2="300.0" y2="269" class="s-line" stroke-width="1"/>
+<text x="8.0" y="247.0" class="muted">44.1% [30.4, 57.4] ungated</text>
+<g class="mark"><title>A4 semantic matching: 44.1% of the 186 good answers unreachable, 95% interval 30.4 to 57.4, ungated</title>
+<line x1="102.3" y1="260.0" x2="179.0" y2="260.0" class="s-ink" stroke-width="1.5"/>
+<line x1="102.3" y1="255.0" x2="102.3" y2="265.0" class="s-ink" stroke-width="1.5"/>
+<line x1="179.0" y1="255.0" x2="179.0" y2="265.0" class="s-ink" stroke-width="1.5"/>
+<circle cx="141.2" cy="260.0" r="4.5" class="ink"/></g>
+<text x="8.0" y="282.0" class="ink">A6  L3 scoring and re-sort</text>
+<line x1="16.0" y1="303" x2="16.0" y2="321" class="s-line" stroke-width="1"/>
+<line x1="72.8" y1="303" x2="72.8" y2="321" class="s-line" stroke-width="1"/>
+<line x1="129.6" y1="303" x2="129.6" y2="321" class="s-line" stroke-width="1"/>
+<line x1="186.4" y1="303" x2="186.4" y2="321" class="s-line" stroke-width="1"/>
+<line x1="243.2" y1="303" x2="243.2" y2="321" class="s-line" stroke-width="1"/>
+<line x1="300.0" y1="303" x2="300.0" y2="321" class="s-line" stroke-width="1"/>
+<text x="8.0" y="299.0" class="muted">51.6% [39.2, 63.6] ungated</text>
+<g class="mark"><title>A6 L3 scoring and re-sort: 51.6% of the 186 good answers unreachable, 95% interval 39.2 to 63.6, ungated</title>
+<line x1="127.2" y1="312.0" x2="196.7" y2="312.0" class="s-ink" stroke-width="1.5"/>
+<line x1="127.2" y1="307.0" x2="127.2" y2="317.0" class="s-ink" stroke-width="1.5"/>
+<line x1="196.7" y1="307.0" x2="196.7" y2="317.0" class="s-ink" stroke-width="1.5"/>
+<circle cx="162.6" cy="312.0" r="4.5" class="ink"/></g>
+<text x="8.0" y="334.0" class="ink">A5  query interpretation</text>
+<line x1="16.0" y1="355" x2="16.0" y2="373" class="s-line" stroke-width="1"/>
+<line x1="72.8" y1="355" x2="72.8" y2="373" class="s-line" stroke-width="1"/>
+<line x1="129.6" y1="355" x2="129.6" y2="373" class="s-line" stroke-width="1"/>
+<line x1="186.4" y1="355" x2="186.4" y2="373" class="s-line" stroke-width="1"/>
+<line x1="243.2" y1="355" x2="243.2" y2="373" class="s-line" stroke-width="1"/>
+<line x1="300.0" y1="355" x2="300.0" y2="373" class="s-line" stroke-width="1"/>
+<text x="8.0" y="351.0" class="ink">69.4% [52.8, 84.5] ungated</text>
+<g class="mark" data-emphasis="A5, query interpretation"><title>A5 query interpretation: 69.4% of the 186 good answers unreachable, 95% interval 52.8 to 84.5, ungated</title>
+<line x1="166.1" y1="364.0" x2="255.9" y2="364.0" class="s-acc" stroke-width="1.5"/>
+<line x1="166.1" y1="359.0" x2="166.1" y2="369.0" class="s-acc" stroke-width="1.5"/>
+<line x1="255.9" y1="359.0" x2="255.9" y2="369.0" class="s-acc" stroke-width="1.5"/>
+<circle cx="213.0" cy="364.0" r="4.5" class="acc"/></g>
+<text x="8.0" y="386.0" class="ink">A2  single pass over index</text>
+<line x1="16.0" y1="407" x2="16.0" y2="425" class="s-line" stroke-width="1"/>
+<line x1="72.8" y1="407" x2="72.8" y2="425" class="s-line" stroke-width="1"/>
+<line x1="129.6" y1="407" x2="129.6" y2="425" class="s-line" stroke-width="1"/>
+<line x1="186.4" y1="407" x2="186.4" y2="425" class="s-line" stroke-width="1"/>
+<line x1="243.2" y1="407" x2="243.2" y2="425" class="s-line" stroke-width="1"/>
+<line x1="300.0" y1="407" x2="300.0" y2="425" class="s-line" stroke-width="1"/>
+<text x="8.0" y="403.0" class="muted">87.1% [79.5, 93.4] ungated</text>
+<g class="mark"><title>A2 single pass over index: 87.1% of the 186 good answers unreachable, 95% interval 79.5 to 93.4, ungated</title>
+<line x1="241.8" y1="416.0" x2="281.3" y2="416.0" class="s-ink" stroke-width="1.5"/>
+<line x1="241.8" y1="411.0" x2="241.8" y2="421.0" class="s-ink" stroke-width="1.5"/>
+<line x1="281.3" y1="411.0" x2="281.3" y2="421.0" class="s-ink" stroke-width="1.5"/>
+<circle cx="263.4" cy="416.0" r="4.5" class="ink"/></g>
+<text x="8.0" y="438.0" class="ink">A1b strict filter, faithful</text>
+<text x="8.0" y="455.0" class="muted">not compared: failed the stability gate</text>
+<line x1="16.0" y1="462" x2="16.0" y2="468" class="s-line" stroke-width="1"/>
+<line x1="72.8" y1="462" x2="72.8" y2="468" class="s-line" stroke-width="1"/>
+<line x1="129.6" y1="462" x2="129.6" y2="468" class="s-line" stroke-width="1"/>
+<line x1="186.4" y1="462" x2="186.4" y2="468" class="s-line" stroke-width="1"/>
+<line x1="243.2" y1="462" x2="243.2" y2="468" class="s-line" stroke-width="1"/>
+<line x1="300.0" y1="462" x2="300.0" y2="468" class="s-line" stroke-width="1"/>
+<text x="16.0" y="486.0" class="muted" text-anchor="middle">0%</text>
+<text x="72.8" y="486.0" class="muted" text-anchor="middle">20%</text>
+<text x="129.6" y="486.0" class="muted" text-anchor="middle">40%</text>
+<text x="186.4" y="486.0" class="muted" text-anchor="middle">60%</text>
+<text x="243.2" y="486.0" class="muted" text-anchor="middle">80%</text>
+<text x="300.0" y="486.0" class="muted" text-anchor="middle">100%</text>
+<text x="160.0" y="508.0" class="muted" text-anchor="middle">share of the 186 good answers made</text>
+<text x="160.0" y="525.0" class="muted" text-anchor="middle">unreachable</text>
+</svg>

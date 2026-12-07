@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" role="img" aria-label="Mean venues a query can return, by number of identical runs, 1 to 10">
+<style>
+text{font-size:11.5px}
+text{font-family:var(--font-mono,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace)}
+.ink{fill:var(--ink,#1f2328)}
+.muted{fill:var(--ink-muted,#59636e)}
+.acc{fill:var(--accent,#9a3412)}
+.s-ink{stroke:var(--ink,#1f2328)}
+.s-muted{stroke:var(--ink-muted,#59636e)}
+.s-line{stroke:var(--line,#d1d9e0)}
+.s-acc{stroke:var(--accent,#9a3412)}
+</style>
+<line x1="70" y1="280.0" x2="600" y2="280.0" class="s-line" stroke-width="1"/>
+<text x="60" y="284.0" class="muted" text-anchor="end">0</text>
+<line x1="70" y1="217.5" x2="600" y2="217.5" class="s-line" stroke-width="1"/>
+<text x="60" y="221.5" class="muted" text-anchor="end">4</text>
+<line x1="70" y1="155.0" x2="600" y2="155.0" class="s-line" stroke-width="1"/>
+<text x="60" y="159.0" class="muted" text-anchor="end">8</text>
+<line x1="70" y1="92.5" x2="600" y2="92.5" class="s-line" stroke-width="1"/>
+<text x="60" y="96.5" class="muted" text-anchor="end">12</text>
+<line x1="70" y1="30.0" x2="600" y2="30.0" class="s-line" stroke-width="1"/>
+<text x="60" y="34.0" class="muted" text-anchor="end">16</text>
+<text x="70.0" y="298" class="muted" text-anchor="middle">1</text>
+<text x="128.9" y="298" class="muted" text-anchor="middle">2</text>
+<text x="187.8" y="298" class="muted" text-anchor="middle">3</text>
+<text x="246.7" y="298" class="muted" text-anchor="middle">4</text>
+<text x="305.6" y="298" class="muted" text-anchor="middle">5</text>
+<text x="364.4" y="298" class="muted" text-anchor="middle">6</text>
+<text x="423.3" y="298" class="muted" text-anchor="middle">7</text>
+<text x="482.2" y="298" class="muted" text-anchor="middle">8</text>
+<text x="541.1" y="298" class="muted" text-anchor="middle">9</text>
+<text x="600.0" y="298" class="muted" text-anchor="middle">10</text>
+<text x="335.0" y="318" class="muted" text-anchor="middle">identical runs</text>
+<text x="20" y="18" class="muted">venues per query, mean of 40</text>
+<polyline points="70.0,147.6 128.9,116.8 187.8,98.0 246.7,84.5 305.6,74.1 364.4,65.6 423.3,58.4 482.2,52.1 541.1,46.4 600.0,41.3" fill="none" class="s-ink" stroke-width="1.5"/>
+<circle cx="70.0" cy="147.6" r="4.5" class="acc"/>
+<circle cx="128.9" cy="116.8" r="3.5" class="ink"/>
+<circle cx="187.8" cy="98.0" r="3.5" class="ink"/>
+<circle cx="246.7" cy="84.5" r="3.5" class="ink"/>
+<circle cx="305.6" cy="74.1" r="3.5" class="ink"/>
+<circle cx="364.4" cy="65.6" r="3.5" class="ink"/>
+<circle cx="423.3" cy="58.4" r="3.5" class="ink"/>
+<circle cx="482.2" cy="52.1" r="3.5" class="ink"/>
+<circle cx="541.1" cy="46.4" r="3.5" class="ink"/>
+<circle cx="600.0" cy="41.3" r="3.5" class="ink"/>
+<text x="82.0" y="169.6" class="ink">1 run: 8.47, 55.5% of ten</text>
+<text x="610.0" y="45.3" class="ink">15.28</text>
+</svg>

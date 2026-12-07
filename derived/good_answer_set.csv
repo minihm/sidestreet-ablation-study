@@ -1,0 +1,187 @@
+qid,query,venue_id,venue_name
+1,cocktail bars in soma,conf_ovt_ovt_2cbaf051-8e55-4bd6-96d1-c0ff2223f128_osm_osm_node_1788820322,Cat Club
+1,cocktail bars in soma,conf_ovt_ovt_32b384f3-afe6-4e66-b92b-c2d3bb1dc388_osm_osm_node_1676994251,Executive Order Bar & Lounge
+1,cocktail bars in soma,conf_ovt_ovt_c3c9c364-d79a-49ca-ad50-6c9538598e2c_osm_osm_node_761906611,Bloodhound
+1,cocktail bars in soma,conf_ovt_ovt_d5c20825-d2e1-4411-8db6-5aa82fa334ab_osm_osm_way_216220336,Thriller Social Club
+1,cocktail bars in soma,conf_ovt_ovt_e6afbdef-74c4-40c3-80fa-bd61a076a43a_osm_osm_node_10158842727,KAIYŌ Rooftop
+2,ramen places mission,conf_ovt_ovt_34a7277e-c0bc-49bf-8d17-db00eedd764c_osm_osm_way_260345816,Ramenwell
+3,wine bars hayes valley,conf_ovt_ovt_4f4a3dfc-26e6-498c-91f3-0e90bbe89941_osm_osm_node_9662065899,Hotel Biron
+3,wine bars hayes valley,conf_ovt_ovt_ea36568b-965f-4882-94c8-03d3b97345a3_osm_osm_node_4081556948,Birba
+5,tacos mission street,conf_ovt_ovt_0a4ff591-6e28-46ba-9d87-3e54214edce0_osm_osm_node_2594294765,Gallardo's
+5,tacos mission street,conf_ovt_ovt_aa729226-aa63-4bfe-9de0-0d3b20e3d524_osm_osm_node_4906760967,Tacos El Patron
+5,tacos mission street,conf_ovt_ovt_aaf50ea3-817a-49b7-af92-eea93c4653f2_osm_osm_node_3202476750,La Taqueria
+5,tacos mission street,conf_ovt_ovt_c57fd103-9813-43e1-858f-0d38a085f1ac_osm_osm_node_9998789022,Taqueria Vallarta
+5,tacos mission street,conf_ovt_ovt_f8fac262-a56c-40f3-aa45-6c0383670449_osm_osm_node_2485515167,Taqueria Cancun
+6,dim sum chinatown,conf_ovt_ovt_0c97812c-7a44-48ae-aab1-a7c9a3903986_osm_osm_node_4753225677,China Live
+6,dim sum chinatown,conf_ovt_ovt_2b20a62b-8911-4b9a-84ec-b35a6ce84634_osm_osm_node_806236997,Chinatown Restaurant
+6,dim sum chinatown,conf_ovt_ovt_9e58c00c-f9bf-4dbf-9fbc-8fa1ef85f53f_osm_osm_node_4196313093,R & G Lounge
+6,dim sum chinatown,conf_ovt_ovt_e4db444b-630e-42af-a462-549ffd82824e_osm_osm_node_4364025826,Mister Jiu's
+6,dim sum chinatown,conf_ovt_ovt_fab7f33d-a996-4472-8042-b3b4d8ce7f9e_osm_osm_node_2338784343,The Garden Restaurant
+7,best restaurants sf,conf_ovt_ovt_004fad19-339a-4870-90d5-822e49bed81f_osm_osm_node_10013767308,Uccello Lounge
+7,best restaurants sf,conf_ovt_ovt_0ca36001-1e85-48b4-b085-f0433e9d06d1_osm_osm_node_6983779169,Pearl 6101
+7,best restaurants sf,conf_ovt_ovt_10351878-9798-49e0-bac4-eda6d62cea9c_osm_osm_node_1493456472,Jay’s Grill
+7,best restaurants sf,conf_ovt_ovt_1503e38b-2ebb-43d6-bef3-70dbbafb5261_osm_osm_node_6554177495,Roosevelt Tamale Parlor
+7,best restaurants sf,conf_ovt_ovt_15d35398-bfeb-42de-97a3-8b397ee57e89_osm_osm_node_4139840846,Los Panchos Restaurant
+7,best restaurants sf,conf_ovt_ovt_16998bc3-db94-442d-b427-f354676f0bc8_osm_osm_node_10633881105,Base Camp
+7,best restaurants sf,conf_ovt_ovt_1813a3cc-88f6-4cb4-b24b-28253a8df11f_osm_osm_node_4625163005,Eagle Cafe
+7,best restaurants sf,conf_ovt_ovt_31864ff8-3f80-4bfb-8995-00d1158c8819_osm_osm_node_2639373746,Salmon Bar
+7,best restaurants sf,conf_ovt_ovt_35d24906-1246-4e0c-bd3a-9b9b54b9315b_osm_osm_node_4121716947,Limewood Bar & Restaurant
+7,best restaurants sf,conf_ovt_ovt_3e7c74b3-d443-465d-a46c-e1775218fba5_osm_osm_node_10279460824,Wildseed
+7,best restaurants sf,conf_ovt_ovt_9d5e4965-0195-4e46-bdde-0f2852a4008a_osm_osm_node_1224107297,Reem's California Mission
+7,best restaurants sf,conf_ovt_ovt_9f31300b-84cb-4daa-8a1e-9715db19cf3b_osm_osm_node_8017457805,Mersea
+7,best restaurants sf,conf_ovt_ovt_d4acb328-ddb6-4295-beda-844096024f7d_osm_osm_way_259056917,Waterfall cevicheria
+7,best restaurants sf,conf_ovt_ovt_f4504897-2834-4dbb-bba2-0b1561a5cf64_osm_osm_node_3379996817,Super Duper Burgers
+8,nice dinner for anniversary,conf_ovt_ovt_14e3fde8-8421-4169-ba48-770ab95c28a3_osm_osm_node_2840137601,Angler
+8,nice dinner for anniversary,conf_ovt_ovt_4864113b-3b0b-411d-b645-bfc477d475cc_osm_osm_node_3641760241,Mourad
+8,nice dinner for anniversary,conf_ovt_ovt_69daeabe-cf1a-4fae-bbf1-3c8d8db4b0fd_osm_osm_node_2403912708,Ernest
+8,nice dinner for anniversary,conf_ovt_ovt_87493023-f689-4067-a7ff-0dbc742e4744_osm_osm_node_4400790593,Gary Danko
+8,nice dinner for anniversary,conf_ovt_ovt_8b0b65b2-46f2-4164-942e-594b524e1ac7_osm_osm_node_2814613117,Bix
+8,nice dinner for anniversary,conf_ovt_ovt_8bffa2d7-eb32-4414-9c57-70a5daf9fe94_osm_osm_node_11436034122,Left Door
+8,nice dinner for anniversary,conf_ovt_ovt_fe00080f-125a-4fca-ae76-dd6f853cc50a_osm_osm_node_9326297143,Hilda and Jesse
+10,most popular cocktail bar in sf,conf_ovt_ovt_5047024b-00b6-494f-918e-f32d9fa6614e_osm_osm_node_4030143560,Trick Dog
+10,most popular cocktail bar in sf,conf_ovt_ovt_78ff8438-c304-436c-b4a5-ec683ad6cbc7_osm_osm_node_10095744878,Moongate Lounge
+10,most popular cocktail bar in sf,conf_ovt_ovt_88db5a6f-bb27-4125-a526-b37a86cceb01_osm_osm_way_223616923,The Alembic
+10,most popular cocktail bar in sf,conf_ovt_ovt_a68dc26b-b235-4faf-9d5d-f268d6fef4da_osm_osm_node_4030526218,Stoa
+10,most popular cocktail bar in sf,conf_ovt_ovt_f6e5584e-1bf7-4b74-8d91-1991c9e2efec_osm_osm_node_10635333073,True Laurel
+13,places with outdoor seating mission,conf_ovt_ovt_b56b7b6b-0869-4e92-9c27-9e73e1e4e73f_osm_osm_node_4148116889,Prubechu
+14,coffee shop with wifi to work,conf_ovt_ovt_058dba48-33e7-4ee8-ac5a-ae98fa7bdba8_osm_osm_node_968355561,Cafe XO
+14,coffee shop with wifi to work,conf_ovt_ovt_1ba7ce81-f091-4153-b83e-322d58c72adc_osm_osm_node_3321734312,Alamo Square Cafe
+14,coffee shop with wifi to work,conf_ovt_ovt_2d2e5830-5524-4476-bba7-508a87cd387a_osm_osm_node_3811469214,Maxfield's House of Caffeine
+14,coffee shop with wifi to work,conf_ovt_ovt_34ed824a-54c9-439d-9d3e-6eb162550653_osm_osm_node_2786939583,The Mill
+14,coffee shop with wifi to work,conf_ovt_ovt_73c7ddee-167d-4b7d-8609-6c9d1c12a59b_osm_osm_node_4735428567,Chica
+14,coffee shop with wifi to work,conf_ovt_ovt_8e266ace-78d5-493b-90a2-c4b5da8786d4_osm_osm_node_1613829032,Blue Bottle Coffee
+14,coffee shop with wifi to work,conf_ovt_ovt_9693d6af-406a-4f58-9ec3-bec85fdd4cd8_osm_osm_node_293573361,Blue Bottle Coffee
+14,coffee shop with wifi to work,conf_ovt_ovt_aef55555-7366-4c73-8e15-32b7fea72e41_osm_osm_node_9875708655,Hardware Coffee Co.
+14,coffee shop with wifi to work,conf_ovt_ovt_ec2b9128-f8d5-419b-8026-74b5db23bbf3_osm_osm_node_4079289934,Sightglass Coffee
+14,coffee shop with wifi to work,conf_ovt_ovt_f62eed8b-17dc-4ee6-8261-ef07b1cc8f6a_osm_osm_node_10897941851,Blue Bottle Coffee
+14,coffee shop with wifi to work,conf_ovt_ovt_fbba44cc-2951-4305-b478-968a79ef6ba7_osm_osm_node_4334847389,901 Columbus
+15,rooftop bar with great views,conf_ovt_ovt_24a1b31f-3b44-495c-9494-14c5dab046a2_osm_osm_node_725100831,Biscuits & Blues
+15,rooftop bar with great views,conf_ovt_ovt_64395e5e-bffa-4c7f-bed5-116886c88a6a_osm_osm_node_1417639584,Top of the Mark
+15,rooftop bar with great views,conf_ovt_ovt_e6afbdef-74c4-40c3-80fa-bd61a076a43a_osm_osm_node_10158842727,KAIYŌ Rooftop
+15,rooftop bar with great views,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco
+15,rooftop bar with great views,conf_ovt_ovt_e9ff8f0c-2db8-4fae-b32d-3c2a3692c6fc_osm_osm_node_61675193,Martuni's
+15,rooftop bar with great views,conf_ovt_ovt_f07e2551-8eb0-4fb8-acd4-7f5c801ab3ff_fsq_fsq_4c63485179d1e21e255ed815,Roof To Bank
+15,rooftop bar with great views,conf_ovt_ovt_fb3c29fb-8cc0-440e-8a92-506aaa0f1004_osm_osm_node_298086258,Starlite
+17,place like Tartine,conf_ovt_ovt_1ba7ce81-f091-4153-b83e-322d58c72adc_osm_osm_node_3321734312,Alamo Square Cafe
+17,place like Tartine,conf_ovt_ovt_21da5354-69b9-4e21-a82e-fb62730db7d2_osm_osm_node_4951963981,Cafe Enchante
+17,place like Tartine,conf_ovt_ovt_41bce669-8215-494d-b547-e0fb25ec2fea_osm_osm_node_11698616631,Caffe Central
+17,place like Tartine,conf_ovt_ovt_543a9609-7946-4515-ac10-852558a53b85_osm_osm_node_360463846,Chloe's Cafe
+17,place like Tartine,conf_ovt_ovt_70ce3b12-fd36-470b-8359-d4d30258a9cf_osm_osm_node_4616009525,Cassava
+17,place like Tartine,conf_ovt_ovt_73c7ddee-167d-4b7d-8609-6c9d1c12a59b_osm_osm_node_4735428567,Chica
+17,place like Tartine,conf_ovt_ovt_90fb099b-079c-4dd5-9b8a-41ade72baefc_osm_osm_node_3564515774,New Taraval Cafe
+18,cozy wine bar for a date,conf_ovt_ovt_1ca21e8b-c4ef-47b6-a5b0-8949090e8f45_osm_osm_node_9341171152,California Wine Merchant
+18,cozy wine bar for a date,conf_ovt_ovt_1ee8633d-c85d-436a-bee9-6d0eb5803682_osm_osm_node_1844915443,Press Club
+18,cozy wine bar for a date,conf_ovt_ovt_8b256ff3-b575-41ed-b5fa-c9dbabf2ff13_osm_osm_node_13631146967,Etcetera Wine Bar
+18,cozy wine bar for a date,conf_ovt_ovt_91183431-fe94-4214-b104-15943699b0dc_osm_osm_node_632817679,Binu Bonu
+18,cozy wine bar for a date,conf_ovt_ovt_9e7a1b1a-1bc7-4899-abd5-bba4edcc170e_osm_osm_node_10558070235,Buddy
+18,cozy wine bar for a date,conf_ovt_ovt_b988f20c-6ac7-4238-90c5-9b277af8e169_osm_osm_node_6426948685,20 Spot
+18,cozy wine bar for a date,conf_ovt_ovt_f2152777-bad6-47d7-93a4-8c84cdbb1a4c_osm_osm_node_9039255113,Bodega
+20,live music tonight,conf_ovt_ovt_0c2fa0af-6373-4577-8c3a-e79a27c3bd0c_fsq_fsq_555e58ad498e9137bc49f191,The Midway
+20,live music tonight,conf_ovt_ovt_25aed143-0f1e-45d7-956c-81a761771557_fsq_fsq_40f71a80f964a520b20a1fe3,Sigmund Stern Grove
+20,live music tonight,conf_ovt_ovt_3539c4d4-fe50-4975-a544-45d80a08ce15_fsq_fsq_4ec6e5ff5c5ce271bce0890d,Sphinx
+20,live music tonight,conf_ovt_ovt_cdae594e-e1f9-46dd-901b-d8b30ea97619_osm_osm_way_30896932,Spreckles Temple Of Music Golden Gate Park
+20,live music tonight,conf_ovt_ovt_e50f59e6-654f-46e0-ab56-6fd1512c0747_osm_osm_node_5182461992,Peacock Lounge
+23,parks in the mission,conf_ovt_ovt_626853d7-85f0-4771-88a7-1ae52fbe81ac_fsq_fsq_49b86ef3f964a52043531fe3,Potrero Del Sol Park
+23,parks in the mission,conf_ovt_ovt_67279c53-c01a-43fb-a812-95599e786786_fsq_fsq_4aaeb09bf964a520f16220e3,24th & York Mini Park
+23,parks in the mission,conf_ovt_ovt_8294b36a-e297-4ad3-864e-8bf300c2913e_fsq_fsq_594dc78d037be13aa5a864e3,In Chan Kaajal Park
+23,parks in the mission,conf_ovt_ovt_9937c15d-3823-4fb1-aa5b-40235c94fc11_fsq_fsq_4a84f3bbf964a520f1fd1fe3,Mission Playground Park
+23,parks in the mission,conf_ovt_ovt_f018c958-ac48-4795-bc27-2595bfc453a4_fsq_fsq_572e5d17498e8844854d25b4,17th & Folsom Park
+24,museums in sf,conf_ovt_ovt_30175ded-af07-4cfc-90e1-0656ffe70d83_osm_osm_way_41692824,San Francisco Museum of Modern Art
+24,museums in sf,conf_ovt_ovt_37cec5d2-9a30-448a-b7bd-0db0916b894c_osm_osm_node_386591692,San Francisco Railway Museum
+24,museums in sf,conf_ovt_ovt_429760b0-fd53-4def-b9df-bfe735265508_osm_osm_node_621529017,Exploratorium
+24,museums in sf,conf_ovt_ovt_5e4b22b7-b367-4416-98e5-5212a5fb9256_osm_osm_node_368166365,Musée Mécanique
+24,museums in sf,conf_ovt_ovt_634bcaf5-d5c4-4ae9-b471-05fe36830f3b_fsq_fsq_4698e043f964a520f0481fe3,San Francisco Cable Car Museum
+24,museums in sf,conf_ovt_ovt_6519db9a-2eaa-47f0-a61d-31d3147abbaf_osm_osm_way_28695389,California Academy of Sciences
+24,museums in sf,conf_ovt_ovt_813b904c-6b32-41ff-954f-8d7a91d7b0e2_osm_osm_node_5038430321,Cartoon Art Museum
+24,museums in sf,conf_ovt_ovt_8883764a-43ff-4a47-9b46-301d3d39709f_fsq_fsq_74af22d798fb4afa13414b3f,California Academy of Sciences
+24,museums in sf,conf_ovt_ovt_8e43e3b6-736a-480b-a89f-f144a6e00042_fsq_fsq_43601880f964a5202e291fe3,Asian Art Museum
+24,museums in sf,conf_ovt_ovt_9d5d268d-5396-4425-9ba0-bc9fdb8be905_osm_osm_relation_1652482,de Young Museum
+24,museums in sf,conf_ovt_ovt_b5b2c173-4ad6-40ba-8ee0-0feb68d108ae_osm_osm_way_288340246,The Walt Disney Family Museum
+24,museums in sf,conf_ovt_ovt_e304ad8b-edde-4395-a232-8f4e185cfbd4_fsq_fsq_4f7e27cae4b02164d8eb7980,Kimball Natural History Museum
+24,museums in sf,conf_ovt_ovt_e9640cdb-cc78-45f0-a95b-c77139e3b039_fsq_fsq_4ba550bef964a520cef938e3,San Francisco Museum of Craft and Design
+24,museums in sf,conf_ovt_ovt_ec70fab8-1b50-4206-bb3a-38a0e9be7e88_fsq_fsq_5aceafe50457b720f2d5b661,San Francisco Museum
+24,museums in sf,conf_ovt_ovt_f00ca16b-7cc8-4a0b-9083-3a25d30f56a8_osm_osm_way_36950438,San Francisco Fire Department Museum
+25,art galleries mission district,conf_ovt_ovt_0240dc3c-ecf2-4839-b6d5-56337ba763b7_fsq_fsq_51f32b2a498e37a1b68abf67,Et Al Gallery
+25,art galleries mission district,conf_ovt_ovt_8dd32445-d1c2-4db9-89b4-f62dc4d4b80f_osm_osm_way_562137990,Luna Rienne Gallery
+25,art galleries mission district,conf_ovt_ovt_9a6197be-caab-4188-ac8d-0fd402428757_osm_osm_node_13062333961,City Art Cooperative Gallery
+25,art galleries mission district,conf_ovt_ovt_9e506cd5-4988-46bd-8f98-3a82c294a830_fsq_fsq_45f440c7f964a520f9431fe3,a.Muse Gallery
+25,art galleries mission district,conf_ovt_ovt_cc7104c6-3b7e-4035-a81f-7acd7479ff28_osm_osm_node_12996561467,Catharine Clark Gallery
+27,Andytown Coffee Roasters,conf_ovt_ovt_166cad2a-34ef-422a-a47b-bc8621148405_osm_osm_node_410845445,Another Cafe
+27,Andytown Coffee Roasters,conf_ovt_ovt_6aa6b632-0f54-4ce6-836f-d0045f778eb6_osm_osm_node_10049432623,Spro Coffeelab
+27,Andytown Coffee Roasters,conf_ovt_ovt_a2c65b31-7755-4967-aafb-6bff6880e0a5_osm_osm_node_2474058013,Mercury Cafe
+27,Andytown Coffee Roasters,conf_ovt_ovt_c71d3570-8857-4733-938f-301c60cfc2f3_osm_osm_node_6326615990,Andytown Coffee Roasters
+27,Andytown Coffee Roasters,conf_ovt_ovt_d99cc1ed-4b23-412d-bb7e-c075f98a1f67_osm_osm_node_5061128432,Andytown Coffee Roasters
+28,Tartine Bakery,conf_ovt_ovt_6466593a-1f96-4f9b-9632-ce8b2c226f4d_osm_osm_node_12637829527,Maison Nico
+28,Tartine Bakery,conf_ovt_ovt_70ce3b12-fd36-470b-8359-d4d30258a9cf_osm_osm_node_4616009525,Cassava
+28,Tartine Bakery,conf_ovt_ovt_90fb099b-079c-4dd5-9b8a-41ade72baefc_osm_osm_node_3564515774,New Taraval Cafe
+28,Tartine Bakery,conf_ovt_ovt_985ff676-9a4b-40b1-a1ff-789072450927_osm_osm_node_4360378092,Tartine Manufactory
+29,Nopa restaurant,conf_ovt_ovt_0e3e8482-7416-4ccc-860f-0596b037dc3a_osm_osm_node_2655466372,Nopalito
+29,Nopa restaurant,conf_ovt_ovt_15d35398-bfeb-42de-97a3-8b397ee57e89_osm_osm_node_4139840846,Los Panchos Restaurant
+29,Nopa restaurant,conf_ovt_ovt_69512d2b-a582-4f58-8b4f-bc33bbe4e612_osm_osm_way_261292748,Nopa
+29,Nopa restaurant,conf_ovt_ovt_9d5e4965-0195-4e46-bdde-0f2852a4008a_osm_osm_node_1224107297,Reem's California Mission
+29,Nopa restaurant,conf_ovt_ovt_e11e503e-e04f-41be-8f2a-23a2f7105724_osm_osm_node_5276121818,Minnie Bell's Soul Movement
+30,El Farolito taqueria,conf_ovt_ovt_5ee23034-ca7b-4915-a118-445113833940_osm_osm_node_1974596596,Taquería El Farolito
+30,El Farolito taqueria,conf_ovt_ovt_aaf50ea3-817a-49b7-af92-eea93c4653f2_osm_osm_node_3202476750,La Taqueria
+30,El Farolito taqueria,conf_ovt_ovt_f8fac262-a56c-40f3-aa45-6c0383670449_osm_osm_node_2485515167,Taqueria Cancun
+30,El Farolito taqueria,seed_elfarolito_mission,El Farolito
+31,restrants near dolores park,conf_ovt_ovt_16998bc3-db94-442d-b427-f354676f0bc8_osm_osm_node_10633881105,Base Camp
+31,restrants near dolores park,conf_ovt_ovt_1736a84f-8df1-4d34-85c3-78812b1356e6_osm_osm_node_4533350891,El Techo
+31,restrants near dolores park,conf_ovt_ovt_31864ff8-3f80-4bfb-8995-00d1158c8819_osm_osm_node_2639373746,Salmon Bar
+31,restrants near dolores park,conf_ovt_ovt_8cf18400-dec9-4554-9299-071b2aff0665_osm_osm_node_6780339985,Barberio Osteria
+31,restrants near dolores park,conf_ovt_ovt_9d5e4965-0195-4e46-bdde-0f2852a4008a_osm_osm_node_1224107297,Reem's California Mission
+31,restrants near dolores park,conf_ovt_ovt_b56b7b6b-0869-4e92-9c27-9e73e1e4e73f_osm_osm_node_4148116889,Prubechu
+31,restrants near dolores park,conf_ovt_ovt_bd336ceb-1929-441b-aa31-58b62e7356de_osm_osm_node_2612989373,Dolores Park Cafe
+31,restrants near dolores park,conf_ovt_ovt_c2e0f26e-c0ec-4fc2-9578-97c05eaacd92_osm_osm_node_2657930588,Good Good Culture Club
+32,musems sf,conf_ovt_ovt_30175ded-af07-4cfc-90e1-0656ffe70d83_osm_osm_way_41692824,San Francisco Museum of Modern Art
+32,musems sf,conf_ovt_ovt_37cec5d2-9a30-448a-b7bd-0db0916b894c_osm_osm_node_386591692,San Francisco Railway Museum
+32,musems sf,conf_ovt_ovt_3f279f57-7557-4399-96e6-3357454c0beb_osm_osm_way_705309578,Randall Museum
+32,musems sf,conf_ovt_ovt_429760b0-fd53-4def-b9df-bfe735265508_osm_osm_node_621529017,Exploratorium
+32,musems sf,conf_ovt_ovt_634bcaf5-d5c4-4ae9-b471-05fe36830f3b_fsq_fsq_4698e043f964a520f0481fe3,San Francisco Cable Car Museum
+32,musems sf,conf_ovt_ovt_6519db9a-2eaa-47f0-a61d-31d3147abbaf_osm_osm_way_28695389,California Academy of Sciences
+32,musems sf,conf_ovt_ovt_8883764a-43ff-4a47-9b46-301d3d39709f_fsq_fsq_74af22d798fb4afa13414b3f,California Academy of Sciences
+32,musems sf,conf_ovt_ovt_9d5d268d-5396-4425-9ba0-bc9fdb8be905_osm_osm_relation_1652482,de Young Museum
+32,musems sf,conf_ovt_ovt_b5b2c173-4ad6-40ba-8ee0-0feb68d108ae_osm_osm_way_288340246,The Walt Disney Family Museum
+32,musems sf,conf_ovt_ovt_e304ad8b-edde-4395-a232-8f4e185cfbd4_fsq_fsq_4f7e27cae4b02164d8eb7980,Kimball Natural History Museum
+32,musems sf,conf_ovt_ovt_e9640cdb-cc78-45f0-a95b-c77139e3b039_fsq_fsq_4ba550bef964a520cef938e3,San Francisco Museum of Craft and Design
+32,musems sf,conf_ovt_ovt_ec70fab8-1b50-4206-bb3a-38a0e9be7e88_fsq_fsq_5aceafe50457b720f2d5b661,San Francisco Museum
+33,cofee shops soma,conf_ovt_ovt_5a180d56-0671-4e60-aeb8-1f2c1dd8c06a_osm_osm_node_761916174,The Nosh Box
+33,cofee shops soma,conf_ovt_ovt_7c226358-c17a-47a6-8404-257c0ca0b4e7_osm_osm_node_4693634741,Cafe Réveille
+33,cofee shops soma,conf_ovt_ovt_b5495e34-c536-4278-b0e0-f96a000ecfc8_osm_osm_node_3455075355,Cafe du Soleil
+33,cofee shops soma,conf_ovt_ovt_cce59eae-32e5-4d85-b04c-976a0b4de021_fsq_fsq_4bafe929f964a520df2a3ce3,Harrison Park
+33,cofee shops soma,conf_ovt_ovt_d35a200a-9703-4ff2-8bcd-fb7acf14a36a_osm_osm_node_4249436492,Mo'z Cafe
+36,something fun tonight,conf_ovt_ovt_8b0b65b2-46f2-4164-942e-594b524e1ac7_osm_osm_node_2814613117,Bix
+36,something fun tonight,conf_ovt_ovt_b4ee4586-b9b8-44f5-a13f-c3ed2cd87181_osm_osm_node_4839249789,Madrone Art Bar
+36,something fun tonight,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco
+36,something fun tonight,conf_ovt_ovt_e9ff8f0c-2db8-4fae-b32d-3c2a3692c6fc_osm_osm_node_61675193,Martuni's
+38,food near me,conf_ovt_ovt_004c8292-2535-4b07-9ec5-e0d27b3d963a_osm_osm_way_257802450,House of Prime Rib
+38,food near me,conf_ovt_ovt_406d5af7-de0a-43b5-a9ed-a2e61ec418a0_osm_osm_node_5901220650,The Richmond
+38,food near me,conf_ovt_ovt_4227eaa5-8b00-40e1-9e3e-989c3838e826_osm_osm_node_4238459892,Ambrosia Bakery
+38,food near me,conf_ovt_ovt_5f50665b-8868-42a6-a5b6-697a4fe9bb90_osm_osm_node_825967002,Swan Oyster Depot
+38,food near me,conf_ovt_ovt_69512d2b-a582-4f58-8b4f-bc33bbe4e612_osm_osm_way_261292748,Nopa
+38,food near me,conf_ovt_ovt_69daeabe-cf1a-4fae-bbf1-3c8d8db4b0fd_osm_osm_node_2403912708,Ernest
+38,food near me,conf_ovt_ovt_73c7ddee-167d-4b7d-8609-6c9d1c12a59b_osm_osm_node_4735428567,Chica
+38,food near me,conf_ovt_ovt_7b3f103c-9969-4e58-a428-b2b28ea057d0_osm_osm_node_7671115301,Aiso
+38,food near me,conf_ovt_ovt_90be5341-6c85-450f-95aa-dfcc5c5b2b19_osm_osm_node_3238413661,Una Pizza Napoletana
+38,food near me,conf_ovt_ovt_9d5e4965-0195-4e46-bdde-0f2852a4008a_osm_osm_node_1224107297,Reem's California Mission
+38,food near me,conf_ovt_ovt_a8e66b32-109e-4e46-a029-15a921d46eed_osm_osm_way_260946370,Penny Roma
+38,food near me,conf_ovt_ovt_aaf50ea3-817a-49b7-af92-eea93c4653f2_osm_osm_node_3202476750,La Taqueria
+38,food near me,conf_ovt_ovt_ae2af591-b565-463d-a60e-e607ddd01366_osm_osm_way_263242710,Copra
+38,food near me,conf_ovt_ovt_c119d230-a9ee-4a79-ae0b-bc1a8d94b1c1_osm_osm_node_5893605749,Good Luck Dim Sum
+38,food near me,conf_ovt_ovt_cfe15318-0cea-486f-a6f6-9bc00f61c05f_osm_osm_node_4436674292,Benu
+38,food near me,conf_ovt_ovt_d71033a5-da0a-4364-adf7-1ba064a48e16_osm_osm_node_3702219083,Tony's Pizza Napoletana
+38,food near me,conf_ovt_ovt_e11e503e-e04f-41be-8f2a-23a2f7105724_osm_osm_node_5276121818,Minnie Bell's Soul Movement
+38,food near me,conf_ovt_ovt_e4db444b-630e-42af-a462-549ffd82824e_osm_osm_node_4364025826,Mister Jiu's
+39,grab a drink nearby,conf_ovt_ovt_0fa5f00b-fbf6-44b6-b9a9-94c822b4b7e2_osm_osm_node_1493721688,Lookout
+39,grab a drink nearby,conf_ovt_ovt_1e95167d-d41c-42dc-832d-e9db22e1e149_osm_osm_node_378440021,ABV
+39,grab a drink nearby,conf_ovt_ovt_3218e55a-c5c7-47d1-8fc5-8881b7d2ba60_osm_osm_node_7127196316,Midnight Sun
+39,grab a drink nearby,conf_ovt_ovt_45b04702-6873-4eee-a3bc-cdae13166492_osm_osm_node_2624201225,Bar49
+39,grab a drink nearby,conf_ovt_ovt_701cbb28-1a70-4dc3-8038-449d857a45c5_osm_osm_way_287720563,The Riptide
+39,grab a drink nearby,conf_ovt_ovt_788171a4-f610-4928-be38-83aef3e0f58a_osm_osm_node_5859927491,Radhaus
+39,grab a drink nearby,conf_ovt_ovt_a68dc26b-b235-4faf-9d5d-f268d6fef4da_osm_osm_node_4030526218,Stoa
+39,grab a drink nearby,conf_ovt_ovt_c6787c41-e339-4847-a607-364703e82e17_osm_osm_node_6698412416,The Detour
+39,grab a drink nearby,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco
+39,grab a drink nearby,conf_ovt_ovt_e9ff8f0c-2db8-4fae-b32d-3c2a3692c6fc_osm_osm_node_61675193,Martuni's
+40,happy hour in the financial district,conf_ovt_ovt_09e5431d-df83-4946-911e-96cf9ba23a88_fsq_fsq_4d5ebeeb618aa0902931ede1,The Caviar Docks
+40,happy hour in the financial district,conf_ovt_ovt_6158d5ab-1865-4edf-bea6-e4fd5544c844_osm_osm_node_9538820439,Cafe Terminus
+40,happy hour in the financial district,conf_ovt_ovt_77d8ee72-a452-4cbd-8c7c-ca8184ac5698_osm_osm_way_1189071454,Tsar Nicoulai Caviar Café
+40,happy hour in the financial district,conf_ovt_ovt_f8044fc1-0730-4541-8f95-8c71bb2372bc_osm_osm_node_4129601492,The Treasury

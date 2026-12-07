@@ -1,0 +1,612 @@
+qid,venue_id,venue_name,runs_appeared_of_10
+1,conf_ovt_ovt_2cbaf051-8e55-4bd6-96d1-c0ff2223f128_osm_osm_node_1788820322,Cat Club,7
+1,conf_ovt_ovt_32b384f3-afe6-4e66-b92b-c2d3bb1dc388_osm_osm_node_1676994251,Executive Order Bar & Lounge,10
+1,conf_ovt_ovt_c3c9c364-d79a-49ca-ad50-6c9538598e2c_osm_osm_node_761906611,Bloodhound,7
+1,conf_ovt_ovt_d5c20825-d2e1-4411-8db6-5aa82fa334ab_osm_osm_way_216220336,Thriller Social Club,7
+1,conf_ovt_ovt_e6afbdef-74c4-40c3-80fa-bd61a076a43a_osm_osm_node_10158842727,KAIYŌ Rooftop,7
+2,conf_ovt_ovt_34a7277e-c0bc-49bf-8d17-db00eedd764c_osm_osm_way_260345816,Ramenwell,10
+3,conf_ovt_ovt_4f4a3dfc-26e6-498c-91f3-0e90bbe89941_osm_osm_node_9662065899,Hotel Biron,10
+3,conf_ovt_ovt_ea36568b-965f-4882-94c8-03d3b97345a3_osm_osm_node_4081556948,Birba,10
+4,conf_ovt_ovt_06aa4997-6d02-489e-8296-4e1f263a4765_osm_osm_node_3663976016,Lone Palm,3
+4,conf_ovt_ovt_06c5598a-384f-4653-91e7-c003c9548325_osm_osm_node_9328656115,Persona,9
+4,conf_ovt_ovt_0e0f7467-bd58-478e-b908-1c267158fb87_osm_osm_node_528511748,Delirium,4
+4,conf_ovt_ovt_1ade4721-15b5-44e8-a383-7221da11a25d_osm_osm_node_11806415039,Casements Bar,10
+4,conf_ovt_ovt_21bb2eb2-b0d2-40aa-bac2-799a7deb663c_osm_osm_node_9536469191,Savoy Tivoli,8
+4,conf_ovt_ovt_3492d5e2-f4af-4924-88cf-903cd4a45b9c_osm_osm_node_10859142472,Wine Down SF,2
+4,conf_ovt_ovt_45ffd9c3-b173-4214-8080-51ee8401556a_fsq_fsq_4ac3024af964a520079b20e3,The Secret Alley,3
+4,conf_ovt_ovt_47c8a905-8c90-4545-b31b-e65e22cc15b4_osm_osm_node_418540495,SWIG,6
+4,conf_ovt_ovt_47d884ee-4ae7-4263-b9fb-e5808e8eda16_osm_osm_node_11328214993,Dawn Club,6
+4,conf_ovt_ovt_4ae190ef-8a35-428d-a073-7160f940429f_osm_osm_node_366696563,Belle Cora,4
+4,conf_ovt_ovt_587c2029-ddc6-4e78-82aa-b614363f8e6d_osm_osm_node_2627676156,The Royal Cuckoo,1
+4,conf_ovt_ovt_7578007a-ab3f-4f7e-b9ee-8cbfe744b034_fsq_fsq_52fac56c11d2c35d952c91f3,Circle of Peace / Fern Grotto,3
+4,conf_ovt_ovt_81f61ba2-2bd7-464e-80ec-6e2febd07b52_osm_osm_node_3279458748,Asiento,1
+4,conf_ovt_ovt_8b256ff3-b575-41ed-b5fa-c9dbabf2ff13_osm_osm_node_13631146967,Etcetera Wine Bar,6
+4,conf_ovt_ovt_91d33a39-7117-40b5-ab99-d0fbbec21395_osm_osm_node_1626468365,620 Jones St,3
+4,conf_ovt_ovt_9294224e-4547-4ca4-a22f-699bc2fd4215_osm_osm_node_9593474639,The Library,1
+4,conf_ovt_ovt_93414637-a381-477e-99ae-872c9ba294d4_osm_osm_node_4020353440,Fool’s Errand,1
+4,conf_ovt_ovt_9a580edb-5043-4b4a-bed1-2365d832c897_osm_osm_node_11149187371,Mission Bay Wine Bar,3
+4,conf_ovt_ovt_a072c4cf-c73d-467a-be88-b720296eaa84_osm_osm_node_7044799092,Mr. Tipple's Recording Studio,1
+4,conf_ovt_ovt_a68dc26b-b235-4faf-9d5d-f268d6fef4da_osm_osm_node_4030526218,Stoa,10
+4,conf_ovt_ovt_b275a8b1-952d-42b9-b0ee-7e9907cfff4b_fsq_fsq_49c33316f964a5205c561fe3,Sweetie's Art Bar,4
+4,conf_ovt_ovt_b4ee4586-b9b8-44f5-a13f-c3ed2cd87181_osm_osm_node_4839249789,Madrone Art Bar,10
+4,conf_ovt_ovt_b988f20c-6ac7-4238-90c5-9b277af8e169_osm_osm_node_6426948685,20 Spot,4
+4,conf_ovt_ovt_bc54a75b-1b05-4742-8f23-9a15304dd628_osm_osm_node_3702219079,Tony Nik's Cafe,2
+4,conf_ovt_ovt_cf88d374-1b13-4128-aaef-fbaea1aa704e_osm_osm_node_1206794862,Rite Spot Cafe,10
+4,conf_ovt_ovt_d1b7c14d-b5a0-46d1-9596-bce3a6d7ba4e_osm_osm_node_61672275,Noc Noc,1
+4,conf_ovt_ovt_db4283ee-3b51-4867-937b-15baec8a782c_osm_osm_node_819444992,DecoDance Bar,1
+4,conf_ovt_ovt_e25a677e-21b3-4a71-ae9e-24f989585d30_osm_osm_node_4331553009,Ocean Ale House,10
+4,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco,10
+4,conf_ovt_ovt_e9ff8f0c-2db8-4fae-b32d-3c2a3692c6fc_osm_osm_node_61675193,Martuni's,10
+4,conf_ovt_ovt_fff1def4-0573-44ee-bb3b-309b55c74cb3_osm_osm_node_9181748926,Stookey's Club Moderne,1
+5,conf_ovt_ovt_0a4ff591-6e28-46ba-9d87-3e54214edce0_osm_osm_node_2594294765,Gallardo's,10
+5,conf_ovt_ovt_aa729226-aa63-4bfe-9de0-0d3b20e3d524_osm_osm_node_4906760967,Tacos El Patron,10
+5,conf_ovt_ovt_aaf50ea3-817a-49b7-af92-eea93c4653f2_osm_osm_node_3202476750,La Taqueria,10
+5,conf_ovt_ovt_c57fd103-9813-43e1-858f-0d38a085f1ac_osm_osm_node_9998789022,Taqueria Vallarta,10
+5,conf_ovt_ovt_f8fac262-a56c-40f3-aa45-6c0383670449_osm_osm_node_2485515167,Taqueria Cancun,10
+6,conf_ovt_ovt_0c97812c-7a44-48ae-aab1-a7c9a3903986_osm_osm_node_4753225677,China Live,8
+6,conf_ovt_ovt_15c88514-3d36-427e-b10c-9d18c88b59ad_osm_osm_node_4631982805,Golden Dragon Restaurant,2
+6,conf_ovt_ovt_2b20a62b-8911-4b9a-84ec-b35a6ce84634_osm_osm_node_806236997,Chinatown Restaurant,10
+6,conf_ovt_ovt_44554800-9781-4811-a0c9-6afb74ae4582_osm_osm_node_5032787221,Spicy King,1
+6,conf_ovt_ovt_9e58c00c-f9bf-4dbf-9fbc-8fa1ef85f53f_osm_osm_node_4196313093,R & G Lounge,10
+6,conf_ovt_ovt_c6705db5-3e50-46ed-9146-889b1a017844_osm_osm_node_7120463110,Hunan House,2
+6,conf_ovt_ovt_e4db444b-630e-42af-a462-549ffd82824e_osm_osm_node_4364025826,Mister Jiu's,8
+6,conf_ovt_ovt_fab7f33d-a996-4472-8042-b3b4d8ce7f9e_osm_osm_node_2338784343,The Garden Restaurant,9
+7,conf_ovt_ovt_004fad19-339a-4870-90d5-822e49bed81f_osm_osm_node_10013767308,Uccello Lounge,10
+7,conf_ovt_ovt_0ca36001-1e85-48b4-b085-f0433e9d06d1_osm_osm_node_6983779169,Pearl 6101,10
+7,conf_ovt_ovt_10351878-9798-49e0-bac4-eda6d62cea9c_osm_osm_node_1493456472,Jay’s Grill,10
+7,conf_ovt_ovt_1503e38b-2ebb-43d6-bef3-70dbbafb5261_osm_osm_node_6554177495,Roosevelt Tamale Parlor,10
+7,conf_ovt_ovt_15d35398-bfeb-42de-97a3-8b397ee57e89_osm_osm_node_4139840846,Los Panchos Restaurant,10
+7,conf_ovt_ovt_16998bc3-db94-442d-b427-f354676f0bc8_osm_osm_node_10633881105,Base Camp,10
+7,conf_ovt_ovt_1813a3cc-88f6-4cb4-b24b-28253a8df11f_osm_osm_node_4625163005,Eagle Cafe,10
+7,conf_ovt_ovt_31864ff8-3f80-4bfb-8995-00d1158c8819_osm_osm_node_2639373746,Salmon Bar,10
+7,conf_ovt_ovt_35d24906-1246-4e0c-bd3a-9b9b54b9315b_osm_osm_node_4121716947,Limewood Bar & Restaurant,10
+7,conf_ovt_ovt_3e7c74b3-d443-465d-a46c-e1775218fba5_osm_osm_node_10279460824,Wildseed,10
+7,conf_ovt_ovt_9d5e4965-0195-4e46-bdde-0f2852a4008a_osm_osm_node_1224107297,Reem's California Mission,10
+7,conf_ovt_ovt_9f31300b-84cb-4daa-8a1e-9715db19cf3b_osm_osm_node_8017457805,Mersea,10
+7,conf_ovt_ovt_d4acb328-ddb6-4295-beda-844096024f7d_osm_osm_way_259056917,Waterfall cevicheria,10
+7,conf_ovt_ovt_f4504897-2834-4dbb-bba2-0b1561a5cf64_osm_osm_node_3379996817,Super Duper Burgers,10
+8,conf_ovt_ovt_073e13ba-9edc-4a60-9fce-37d18879c595_osm_osm_node_2297205772,Serpentine,2
+8,conf_ovt_ovt_0ca36001-1e85-48b4-b085-f0433e9d06d1_osm_osm_node_6983779169,Pearl 6101,1
+8,conf_ovt_ovt_0ea6d049-05bd-416b-8bc4-b821df7601ca_osm_osm_node_1806978712,Bar Agricole,2
+8,conf_ovt_ovt_14e3fde8-8421-4169-ba48-770ab95c28a3_osm_osm_node_2840137601,Angler,6
+8,conf_ovt_ovt_1736a84f-8df1-4d34-85c3-78812b1356e6_osm_osm_node_4533350891,El Techo,1
+8,conf_ovt_ovt_19729d3a-f033-4df7-9232-d6f23e4655ab_osm_osm_node_8758527004,Mastro's Steakhouse,4
+8,conf_ovt_ovt_1b4bddd3-bd49-4731-a7c3-faa50bf561bf_osm_osm_node_6371947786,Charmaine's Rooftop Bar & Lounge,3
+8,conf_ovt_ovt_2211a24e-d573-4163-9853-54686828dd94_osm_osm_node_12939867831,Corzetti,1
+8,conf_ovt_ovt_4864113b-3b0b-411d-b645-bfc477d475cc_osm_osm_node_3641760241,Mourad,10
+8,conf_ovt_ovt_5f71be3e-2cd2-41f5-9485-4132620c4638_osm_osm_node_5538811227,Parker Potrero,1
+8,conf_ovt_ovt_69512d2b-a582-4f58-8b4f-bc33bbe4e612_osm_osm_way_261292748,Nopa,1
+8,conf_ovt_ovt_69daeabe-cf1a-4fae-bbf1-3c8d8db4b0fd_osm_osm_node_2403912708,Ernest,10
+8,conf_ovt_ovt_87493023-f689-4067-a7ff-0dbc742e4744_osm_osm_node_4400790593,Gary Danko,10
+8,conf_ovt_ovt_8b0b65b2-46f2-4164-942e-594b524e1ac7_osm_osm_node_2814613117,Bix,10
+8,conf_ovt_ovt_8bffa2d7-eb32-4414-9c57-70a5daf9fe94_osm_osm_node_11436034122,Left Door,10
+8,conf_ovt_ovt_8c374984-e75d-4b18-9a51-8be55095f681_osm_osm_node_1615157213,Ciccino,1
+8,conf_ovt_ovt_944ef5a8-3ca6-4ea8-8db1-fe3ecda0187a_osm_osm_node_4527812889,SPQR,1
+8,conf_ovt_ovt_9819d5fe-9d42-4ce7-800c-33c25b5a352e_osm_osm_node_343611010,Everest Kitchen,6
+8,conf_ovt_ovt_a8e66b32-109e-4e46-a029-15a921d46eed_osm_osm_way_260946370,Penny Roma,1
+8,conf_ovt_ovt_ac3a5356-de34-48b1-833c-94df29f12015_osm_osm_node_61690921,Comstock Saloon,2
+8,conf_ovt_ovt_af0cfa1a-8fa6-4272-a2c8-94eb33fe1826_osm_osm_way_332372778,Le Central,1
+8,conf_ovt_ovt_cd01c7ce-acdc-45eb-b23f-e60750cf5bbf_osm_osm_node_310973053,China House Restaurant,3
+8,conf_ovt_ovt_e11e503e-e04f-41be-8f2a-23a2f7105724_osm_osm_node_5276121818,Minnie Bell's Soul Movement,1
+8,conf_ovt_ovt_e5726a6e-59a7-4b15-843d-8daa9aac0a5a_osm_osm_node_4085672797,SSAL,3
+8,conf_ovt_ovt_fe00080f-125a-4fca-ae76-dd6f853cc50a_osm_osm_node_9326297143,Hilda and Jesse,6
+8,conf_ovt_ovt_feabebf1-017f-4663-9454-b934ba7a93d4_osm_osm_node_10091235854,Osso Steakhouse,7
+9,conf_ovt_ovt_004fad19-339a-4870-90d5-822e49bed81f_osm_osm_node_10013767308,Uccello Lounge,2
+9,conf_ovt_ovt_10351878-9798-49e0-bac4-eda6d62cea9c_osm_osm_node_1493456472,Jay’s Grill,8
+9,conf_ovt_ovt_28233825-dcfa-4a06-8a86-339fc9e8b0c7_osm_osm_node_5487246120,Kalaches,1
+9,conf_ovt_ovt_3265ed88-d134-46d4-8bb0-490b3b22482e_osm_osm_node_2057396817,The Salad Place & Rotisserie,1
+9,conf_ovt_ovt_3e7c74b3-d443-465d-a46c-e1775218fba5_osm_osm_node_10279460824,Wildseed,10
+9,conf_ovt_ovt_41d6924b-a6bc-434b-a440-96cd97faa974_osm_osm_node_12044085318,The Third Floor,2
+9,conf_ovt_ovt_51045d75-3456-4bd8-9e7e-73f06b75d510_osm_osm_node_1629213217,Bini's Kitchen,10
+9,conf_ovt_ovt_549982e7-d303-4890-a87a-44ca2427c2d1_osm_osm_node_6290506856,Farmhouse Kitchen Thai Cuisine,10
+9,conf_ovt_ovt_572bec14-f03f-451a-992f-f4d55e401186_osm_osm_node_5279875621,Yemen Kitchen,1
+9,conf_ovt_ovt_598a5061-43a5-4ea9-ba22-54aae400d092_osm_osm_node_4071080690,The Game Parlour,5
+9,conf_ovt_ovt_71d20151-81a0-40e3-ad94-13760858fbf0_osm_osm_node_11817396093,Bini's Kitchen,1
+9,conf_ovt_ovt_73c7ddee-167d-4b7d-8609-6c9d1c12a59b_osm_osm_node_4735428567,Chica,10
+9,conf_ovt_ovt_76cfa71f-b338-4a07-9777-08e35e5ccd44_osm_osm_way_1391009943,Bar Sprezzatura,2
+9,conf_ovt_ovt_8b5654b4-5e0a-4160-a5ec-a36e3a874280_osm_osm_node_4669461314,Fifty Vara,2
+9,conf_ovt_ovt_8e0bce73-5ae0-4317-834a-60be329770db_osm_osm_node_1463133770,Honor Kitchen & Cocktails,2
+9,conf_ovt_ovt_90fb099b-079c-4dd5-9b8a-41ade72baefc_osm_osm_node_3564515774,New Taraval Cafe,6
+9,conf_ovt_ovt_953626a7-e856-415a-b71a-d538040f3fa3_osm_osm_node_3711137985,The Peach,10
+9,conf_ovt_ovt_96362664-5790-467c-92aa-d799b4a201e8_osm_osm_node_9426889457,The Morning Fix,1
+9,conf_ovt_ovt_98f0bf92-54c8-4aea-a225-c123e45fa32e_osm_osm_node_1428535776,The Bird,10
+9,conf_ovt_ovt_9a009a9b-54ea-4388-bed8-14544b10e212_osm_osm_node_2341485061,Just For You Cafe,1
+9,conf_ovt_ovt_9f31300b-84cb-4daa-8a1e-9715db19cf3b_osm_osm_node_8017457805,Mersea,3
+9,conf_ovt_ovt_b64646b5-078a-4d7f-ba43-56f4638756dc_osm_osm_node_4618078389,Pork Store Cafe,8
+9,conf_ovt_ovt_cd0076ed-62f7-46b5-877b-23e4a80223e6_osm_osm_node_3442537168,Dirty Habit,10
+9,conf_ovt_ovt_cf0f4ad4-8631-479c-ba52-64d5f908d4a6_osm_osm_way_284859359,Parkside Tavern,1
+9,conf_ovt_ovt_d4acb328-ddb6-4295-beda-844096024f7d_osm_osm_way_259056917,Waterfall cevicheria,6
+10,conf_ovt_ovt_04e26398-bb85-458a-ba74-4f5e39b89ad0_osm_osm_node_4106923141,Bow Bow Cocktail Lounge,4
+10,conf_ovt_ovt_16c24560-3db7-4e17-864b-ebac14daf1fd_osm_osm_node_10043936904,Cold Drinks Bar,5
+10,conf_ovt_ovt_200fadaa-3ba4-4743-9dd4-3d9d4dbce631_osm_osm_node_10245940482,The Hotel Utah Saloon,1
+10,conf_ovt_ovt_24a1b31f-3b44-495c-9494-14c5dab046a2_osm_osm_node_725100831,Biscuits & Blues,1
+10,conf_ovt_ovt_29bc320d-b384-4f57-83ae-c299e8975b46_osm_osm_node_10558492785,Third Rail,4
+10,conf_ovt_ovt_2de34fd3-52ee-4749-9465-20fac5b1a608_osm_osm_node_3214153061,Wild Side West,1
+10,conf_ovt_ovt_2e3707d6-e376-4ff1-8172-5437b68ad905_osm_osm_way_148174267,The Temple Bar,1
+10,conf_ovt_ovt_31be11b3-011a-408b-9b67-9d0fef38b49c_osm_osm_node_2454979580,The Sycamore,1
+10,conf_ovt_ovt_32b384f3-afe6-4e66-b92b-c2d3bb1dc388_osm_osm_node_1676994251,Executive Order Bar & Lounge,4
+10,conf_ovt_ovt_401b221a-9bb7-4925-beca-e7dcf8a2dff9_osm_osm_node_1649867191,Wildhawk,1
+10,conf_ovt_ovt_402457fd-3d3f-4f75-addf-3d409d3abda9_osm_osm_node_12321444070,The Fireside Lounge,1
+10,conf_ovt_ovt_5047024b-00b6-494f-918e-f32d9fa6614e_osm_osm_node_4030143560,Trick Dog,9
+10,conf_ovt_ovt_63c02b0c-38f0-44e9-a0cc-9bf0e8ddcc40_fsq_fsq_561d872a498e6af1a243e7a8,The Tree At Laurel And Euclid,5
+10,conf_ovt_ovt_73999323-1c84-4f13-80fd-cee55c97e933_osm_osm_node_1295101185,Smuggler's Cove,1
+10,conf_ovt_ovt_78ff8438-c304-436c-b4a5-ec683ad6cbc7_osm_osm_node_10095744878,Moongate Lounge,9
+10,conf_ovt_ovt_796afd15-8b5f-4f26-8aad-4adb469c3577_osm_osm_node_2287521548,Murio's Trophy Room,1
+10,conf_ovt_ovt_810aa7db-e37a-4988-8c87-4a64b42ad27e_osm_osm_node_725066841,Rye,2
+10,conf_ovt_ovt_88db5a6f-bb27-4125-a526-b37a86cceb01_osm_osm_way_223616923,The Alembic,8
+10,conf_ovt_ovt_8bc36624-6809-412c-a04b-36ab88afa3fe_osm_osm_node_4937368172,Evil Eye,1
+10,conf_ovt_ovt_92454062-712b-4cdb-ab43-a0385882ff3a_osm_osm_node_529771968,Orbit Room,2
+10,conf_ovt_ovt_9cbccad8-27a3-4c77-8e33-ca91a2a29643_osm_osm_node_9603782969,The Pawn Shop,2
+10,conf_ovt_ovt_a68dc26b-b235-4faf-9d5d-f268d6fef4da_osm_osm_node_4030526218,Stoa,10
+10,conf_ovt_ovt_ae197641-6324-40ff-ad66-7075440967df_osm_osm_node_3642090340,Natoma Cabana,2
+10,conf_ovt_ovt_b4ee4586-b9b8-44f5-a13f-c3ed2cd87181_osm_osm_node_4839249789,Madrone Art Bar,1
+10,conf_ovt_ovt_b5d64cb9-cc38-4ab5-8a45-99db08688e87_osm_osm_node_388205890,The Buena Vista,2
+10,conf_ovt_ovt_b96f69b2-dcf6-46f1-a53b-7d9d6cf1e6af_osm_osm_node_529777817,Bourbon and Branch,5
+10,conf_ovt_ovt_d268a6fc-4bcd-4bd1-81c8-508d63f97ed3_osm_osm_node_2963068433,The Buccaneer,1
+10,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco,2
+10,conf_ovt_ovt_e9ff8f0c-2db8-4fae-b32d-3c2a3692c6fc_osm_osm_node_61675193,Martuni's,2
+10,conf_ovt_ovt_f06c67ce-62d8-4a69-82fe-3a8bb0665d65_osm_osm_node_1914749996,Holy Water,1
+10,conf_ovt_ovt_f6e5584e-1bf7-4b74-8d91-1991c9e2efec_osm_osm_node_10635333073,True Laurel,10
+11,conf_ovt_ovt_062cc8f1-a0aa-4421-ad86-60665dc96464_osm_osm_node_3658310528,Mucky Duck,1
+11,conf_ovt_ovt_0fa5f00b-fbf6-44b6-b9a9-94c822b4b7e2_osm_osm_node_1493721688,Lookout,1
+11,conf_ovt_ovt_19b2f586-42b5-42d1-8c64-683b396fe7b6_osm_osm_node_3577376253,The Bar on Dolores,5
+11,conf_ovt_ovt_1ade4721-15b5-44e8-a383-7221da11a25d_osm_osm_node_11806415039,Casements Bar,1
+11,conf_ovt_ovt_1e95167d-d41c-42dc-832d-e9db22e1e149_osm_osm_node_378440021,ABV,6
+11,conf_ovt_ovt_220c3bb9-d7e4-4416-ae0a-ea1e7d2fa3bd_osm_osm_node_9877742323,The Snug,9
+11,conf_ovt_ovt_29bc320d-b384-4f57-83ae-c299e8975b46_osm_osm_node_10558492785,Third Rail,1
+11,conf_ovt_ovt_31be11b3-011a-408b-9b67-9d0fef38b49c_osm_osm_node_2454979580,The Sycamore,1
+11,conf_ovt_ovt_3218e55a-c5c7-47d1-8fc5-8881b7d2ba60_osm_osm_node_7127196316,Midnight Sun,1
+11,conf_ovt_ovt_33efd98c-378f-4901-b8d3-b6192719061b_osm_osm_node_1880217201,Azucar Lounge,1
+11,conf_ovt_ovt_347a1358-bb68-487e-b23b-ee8821c5017e_osm_osm_node_281652933,Shotwell's Saloon,6
+11,conf_ovt_ovt_385e58ca-fd1b-4a6d-9cd7-c3de009656a6_osm_osm_node_2321383079,Toad Hall,1
+11,conf_ovt_ovt_4ae190ef-8a35-428d-a073-7160f940429f_osm_osm_node_366696563,Belle Cora,9
+11,conf_ovt_ovt_5c91825c-3198-4503-9c82-d0131c9c2c20_osm_osm_node_2054109855,Rocks Den,5
+11,conf_ovt_ovt_65d9a12d-5194-42ba-a068-635ee3b09278_osm_osm_node_366723406,The Boardroom,1
+11,conf_ovt_ovt_701cbb28-1a70-4dc3-8038-449d857a45c5_osm_osm_way_287720563,The Riptide,9
+11,conf_ovt_ovt_788171a4-f610-4928-be38-83aef3e0f58a_osm_osm_node_5859927491,Radhaus,6
+11,conf_ovt_ovt_88db5a6f-bb27-4125-a526-b37a86cceb01_osm_osm_way_223616923,The Alembic,1
+11,conf_ovt_ovt_8d75dc3d-a4f9-4683-8ccb-568d40a803bb_osm_osm_way_71515257,Peacekeeper,1
+11,conf_ovt_ovt_981a1388-8f50-425d-b89e-97edf87bf0b8_osm_osm_node_302448211,Dalva,5
+11,conf_ovt_ovt_9e7a1b1a-1bc7-4899-abd5-bba4edcc170e_osm_osm_node_10558070235,Buddy,2
+11,conf_ovt_ovt_a68dc26b-b235-4faf-9d5d-f268d6fef4da_osm_osm_node_4030526218,Stoa,5
+11,conf_ovt_ovt_b275a8b1-952d-42b9-b0ee-7e9907cfff4b_fsq_fsq_49c33316f964a5205c561fe3,Sweetie's Art Bar,1
+11,conf_ovt_ovt_be40dafe-3087-448d-b5bf-9066dbe9f775_osm_osm_way_29100414,Northstar Cafe,4
+11,conf_ovt_ovt_c6787c41-e339-4847-a607-364703e82e17_osm_osm_node_6698412416,The Detour,4
+11,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco,6
+11,conf_ovt_ovt_e9ff8f0c-2db8-4fae-b32d-3c2a3692c6fc_osm_osm_node_61675193,Martuni's,1
+11,conf_ovt_ovt_ecccc247-739c-4e83-859f-c53c3c8c3074_osm_osm_node_2249505215,Murphy's Pub,9
+12,conf_ovt_ovt_01f9a0a6-7649-49cf-aa87-ba101b8d28e3_osm_osm_node_4004801813,Sammy's Cafe,1
+12,conf_ovt_ovt_0523cfc2-fb8f-4f36-a175-74e63c42e5d6_osm_osm_node_4947861135,Antigua Guatemala Restaurant,4
+12,conf_ovt_ovt_074c697c-1d11-4359-9202-47a618c392d4_osm_osm_node_3686447516,Gurung Kitchen,5
+12,conf_ovt_ovt_0c81da0c-c20d-474f-8c14-e8e3c9b136ff_osm_osm_node_9603802253,Pupuseria Rosita,1
+12,conf_ovt_ovt_0ca36001-1e85-48b4-b085-f0433e9d06d1_osm_osm_node_6983779169,Pearl 6101,2
+12,conf_ovt_ovt_166cad2a-34ef-422a-a47b-bc8621148405_osm_osm_node_410845445,Another Cafe,1
+12,conf_ovt_ovt_27ffb632-3d2e-41fb-ac12-14a48778b245_osm_osm_node_4238459492,Lucho's,1
+12,conf_ovt_ovt_280074e4-4950-479c-a546-c5c1543e568e_osm_osm_node_4010350383,Ramen Izakaya Goku,3
+12,conf_ovt_ovt_3af889aa-d051-4952-9a12-6e1d9dc4d3c1_osm_osm_node_4625221574,Himalayan Pizza and Momo,1
+12,conf_ovt_ovt_500f1a06-ec1c-42f6-8d44-d5f4869bb3c9_osm_osm_node_5529666661,Bernal Star,4
+12,conf_ovt_ovt_572bec14-f03f-451a-992f-f4d55e401186_osm_osm_node_5279875621,Yemen Kitchen,5
+12,conf_ovt_ovt_5b2112b2-2a55-4554-a4e0-0a39bd400683_osm_osm_node_4015832275,Rainbow Cafe,1
+12,conf_ovt_ovt_68bd6dfc-65b7-4c8b-9202-f77130eecec7_osm_osm_node_12240482801,Nute's,3
+12,conf_ovt_ovt_69512d2b-a582-4f58-8b4f-bc33bbe4e612_osm_osm_way_261292748,Nopa,9
+12,conf_ovt_ovt_6dee4b20-f375-4b2c-9e62-c6ef427d3e31_osm_osm_node_10008162923,Outta Sight Pizza,1
+12,conf_ovt_ovt_6e2d4a21-0194-49b3-a85d-37614ee1281a_osm_osm_node_968355348,Cafe St Jorge,1
+12,conf_ovt_ovt_71d20151-81a0-40e3-ad94-13760858fbf0_osm_osm_node_11817396093,Bini's Kitchen,3
+12,conf_ovt_ovt_73c7ddee-167d-4b7d-8609-6c9d1c12a59b_osm_osm_node_4735428567,Chica,10
+12,conf_ovt_ovt_7e3d79c4-68f5-4270-8da6-9c3689766cca_osm_osm_node_4628370542,Darren's Cafe,3
+12,conf_ovt_ovt_8049ee70-ff51-44ce-8014-a1d1ce79e959_osm_osm_node_3996620946,Big Joe's,3
+12,conf_ovt_ovt_8ad740ca-8a31-4f89-b800-eb951abc89cb_osm_osm_node_7856936585,Cuisine Of Nepal,8
+12,conf_ovt_ovt_8b65d2c1-d3b7-4a93-8305-fdc7159af2aa_osm_osm_node_11699762312,Z Zoul Cafe,4
+12,conf_ovt_ovt_90be5341-6c85-450f-95aa-dfcc5c5b2b19_osm_osm_node_3238413661,Una Pizza Napoletana,4
+12,conf_ovt_ovt_90fb099b-079c-4dd5-9b8a-41ade72baefc_osm_osm_node_3564515774,New Taraval Cafe,1
+12,conf_ovt_ovt_96362664-5790-467c-92aa-d799b4a201e8_osm_osm_node_9426889457,The Morning Fix,2
+12,conf_ovt_ovt_98f0bf92-54c8-4aea-a225-c123e45fa32e_osm_osm_node_1428535776,The Bird,4
+12,conf_ovt_ovt_9a009a9b-54ea-4388-bed8-14544b10e212_osm_osm_node_2341485061,Just For You Cafe,5
+12,conf_ovt_ovt_9d5e4965-0195-4e46-bdde-0f2852a4008a_osm_osm_node_1224107297,Reem's California Mission,10
+12,conf_ovt_ovt_a8e66b32-109e-4e46-a029-15a921d46eed_osm_osm_way_260946370,Penny Roma,3
+12,conf_ovt_ovt_a932454b-4494-44e6-971a-2e204076eba9_osm_osm_node_712611649,Cybelle's Pizza,1
+12,conf_ovt_ovt_b71959d3-993a-4185-91a8-08f7ba6580ea_osm_osm_way_272580069,Naan N Curry,6
+12,conf_ovt_ovt_c1646959-665f-4b25-9b1b-632eb2a81dc8_osm_osm_node_3562973394,Tennessee Grill,4
+12,conf_ovt_ovt_c4f03734-117d-4e50-bea4-0bda4b17e18c_osm_osm_node_6167347391,El Mil Amores,2
+12,conf_ovt_ovt_cf2479b9-dafa-438f-b3e0-d51a92b3b405_osm_osm_node_2474072786,Rad Radish,5
+12,conf_ovt_ovt_d25ad5ef-aefe-44fb-b765-dccb8dde2db1_osm_osm_node_310948100,New York Pizza,1
+12,conf_ovt_ovt_d30e1a4a-3086-4a03-b9d6-58e5da2fc8fc_osm_osm_way_213590055,Mozzarella Di Bufala Pizzeria,1
+12,conf_ovt_ovt_dcfb5f96-1a5c-4e0d-8b29-ab275c9d7dc9_osm_osm_node_2217659180,Asmara Restaurant,6
+12,conf_ovt_ovt_e11e503e-e04f-41be-8f2a-23a2f7105724_osm_osm_node_5276121818,Minnie Bell's Soul Movement,9
+12,conf_ovt_ovt_e7207d5e-b201-4760-bc6d-08069dac7b59_osm_osm_node_9434351225,Cafe Isabella,2
+12,conf_ovt_ovt_e9b4c1f0-a9eb-469f-b3b0-c603161eb189_osm_osm_node_4018411407,Mama Papa Lithuania Restaurant & Tea House,3
+12,conf_ovt_ovt_f4504897-2834-4dbb-bba2-0b1561a5cf64_osm_osm_node_3379996817,Super Duper Burgers,1
+12,conf_ovt_ovt_f99d311d-6a56-48d0-8b58-4f5e027e4eff_osm_osm_node_960932055,Java Beach Cafe,1
+13,conf_ovt_ovt_1736a84f-8df1-4d34-85c3-78812b1356e6_osm_osm_node_4533350891,El Techo,4
+13,conf_ovt_ovt_1ade4721-15b5-44e8-a383-7221da11a25d_osm_osm_node_11806415039,Casements Bar,1
+13,conf_ovt_ovt_2d38ad29-4719-4d82-938d-6d3ea4a4bfaf_osm_osm_node_3999212622,Farmhouse Kitchen Thai Cuisine,1
+13,conf_ovt_ovt_31be11b3-011a-408b-9b67-9d0fef38b49c_osm_osm_node_2454979580,The Sycamore,3
+13,conf_ovt_ovt_393d46c2-b94b-48d9-ae09-2fa16bb69814_osm_osm_node_4114603089,Mothership,1
+13,conf_ovt_ovt_4d602284-11ca-4069-9e44-68ffbcfdad64_osm_osm_node_6821718111,Anatolian Table,4
+13,conf_ovt_ovt_508ee183-672e-49f1-a2f4-45094ca0551c_osm_osm_node_10600380560,Bar TZA,2
+13,conf_ovt_ovt_6c6131e6-dde0-4d32-8b4d-f4237dd404f9_osm_osm_node_10653835785,Healthyish Republic,1
+13,conf_ovt_ovt_79b97819-f56d-4c9b-aa61-c82ad0adb749_osm_osm_node_10600380562,Cafe La Taza,4
+13,conf_ovt_ovt_81f61ba2-2bd7-464e-80ec-6e2febd07b52_osm_osm_node_3279458748,Asiento,1
+13,conf_ovt_ovt_8403c0e7-dc46-4bad-8e04-69fef346fb58_osm_osm_node_1168850885,Rosamunde Sausage Grill,1
+13,conf_ovt_ovt_8cf18400-dec9-4554-9299-071b2aff0665_osm_osm_node_6780339985,Barberio Osteria,2
+13,conf_ovt_ovt_9d5e4965-0195-4e46-bdde-0f2852a4008a_osm_osm_node_1224107297,Reem's California Mission,1
+13,conf_ovt_ovt_ad4c09f7-a9aa-4366-b4ec-15ca5ca62e88_osm_osm_node_2130160675,Charlie's Cafe,5
+13,conf_ovt_ovt_afd49dbc-b629-4057-ace0-5b5bf4542b64_osm_osm_way_256092423,Atlas Cafe,4
+13,conf_ovt_ovt_b56b7b6b-0869-4e92-9c27-9e73e1e4e73f_osm_osm_node_4148116889,Prubechu,9
+13,conf_ovt_ovt_c2e0f26e-c0ec-4fc2-9578-97c05eaacd92_osm_osm_node_2657930588,Good Good Culture Club,3
+13,conf_ovt_ovt_f16f8977-875c-47c2-b0ba-907b259600db_osm_osm_node_9702050409,Coffeeshop,1
+13,conf_ovt_ovt_f2d2a1d6-cb7e-4fef-800e-3b74e25617b3_osm_osm_node_2130160677,Precita Park Cafe and Grill,1
+14,conf_ovt_ovt_01f9a0a6-7649-49cf-aa87-ba101b8d28e3_osm_osm_node_4004801813,Sammy's Cafe,3
+14,conf_ovt_ovt_03859a0b-2d0a-45dd-b5de-0d0b86bf931a_osm_osm_node_1314544511,Paradise Park Cafe,6
+14,conf_ovt_ovt_058dba48-33e7-4ee8-ac5a-ae98fa7bdba8_osm_osm_node_968355561,Cafe XO,9
+14,conf_ovt_ovt_156e7569-6025-43a5-833f-53f9da510a61_osm_osm_node_3801395648,Coffee Cantata,3
+14,conf_ovt_ovt_166cad2a-34ef-422a-a47b-bc8621148405_osm_osm_node_410845445,Another Cafe,7
+14,conf_ovt_ovt_1ba7ce81-f091-4153-b83e-322d58c72adc_osm_osm_node_3321734312,Alamo Square Cafe,9
+14,conf_ovt_ovt_21da5354-69b9-4e21-a82e-fb62730db7d2_osm_osm_node_4951963981,Cafe Enchante,4
+14,conf_ovt_ovt_2d2e5830-5524-4476-bba7-508a87cd387a_osm_osm_node_3811469214,Maxfield's House of Caffeine,8
+14,conf_ovt_ovt_348c9caa-274e-4e28-855b-5984e1469fe7_osm_osm_node_7012851704,The Coffee Movement,3
+14,conf_ovt_ovt_34ed824a-54c9-439d-9d3e-6eb162550653_osm_osm_node_2786939583,The Mill,10
+14,conf_ovt_ovt_4580c778-430d-40c7-b6d4-126fac5117cd_osm_osm_node_4625221570,Lafayette Coffee Shop,1
+14,conf_ovt_ovt_47ec445b-9a12-4df4-b271-0fb349f5a80a_fsq_fsq_51e37210498e2b40f3a5e495,The Laundry Cafe,1
+14,conf_ovt_ovt_518ce890-1aec-41f4-a1b4-86cd46f5673c_osm_osm_node_3641568148,Blue Bottle Coffee,3
+14,conf_ovt_ovt_647cd589-a6ed-492b-a758-38f371d0b52c_osm_osm_node_4259001279,Gaslamp Cafe,3
+14,conf_ovt_ovt_73c7ddee-167d-4b7d-8609-6c9d1c12a59b_osm_osm_node_4735428567,Chica,9
+14,conf_ovt_ovt_78c2985d-36b5-40df-8e18-e50c01b55887_osm_osm_node_1713269606,Bernie's Cafe,4
+14,conf_ovt_ovt_8e266ace-78d5-493b-90a2-c4b5da8786d4_osm_osm_node_1613829032,Blue Bottle Coffee,10
+14,conf_ovt_ovt_9693d6af-406a-4f58-9ec3-bec85fdd4cd8_osm_osm_node_293573361,Blue Bottle Coffee,9
+14,conf_ovt_ovt_a0b543e3-0a80-45f0-9b18-94fc61c6117d_osm_osm_node_2429468220,Capital One Café,3
+14,conf_ovt_ovt_aef55555-7366-4c73-8e15-32b7fea72e41_osm_osm_node_9875708655,Hardware Coffee Co.,10
+14,conf_ovt_ovt_bdb15672-6c04-4af5-bea9-3f95ec7aa69f_osm_osm_node_1674129444,The Coffee Mill,5
+14,conf_ovt_ovt_de68d553-c438-44f6-874f-b134fa3d5865_osm_osm_node_4247487817,Philz Coffee,1
+14,conf_ovt_ovt_ec2b9128-f8d5-419b-8026-74b5db23bbf3_osm_osm_node_4079289934,Sightglass Coffee,9
+14,conf_ovt_ovt_ef44c6c0-470d-4cfd-929e-54d64775dfd7_osm_osm_node_11707124277,CoffeeShop,3
+14,conf_ovt_ovt_f165e6d4-714b-42c8-9e67-f27a5ba289aa_osm_osm_node_8119748208,Rise & Grind Coffee and Tea,4
+14,conf_ovt_ovt_f62eed8b-17dc-4ee6-8261-ef07b1cc8f6a_osm_osm_node_10897941851,Blue Bottle Coffee,8
+14,conf_ovt_ovt_f653b8c6-e122-4641-b2ac-6aa01291274f_osm_osm_node_9897737049,Blue Bottle Coffee,2
+14,conf_ovt_ovt_fbba44cc-2951-4305-b478-968a79ef6ba7_osm_osm_node_4334847389,901 Columbus,8
+14,seed_noisebridge,Noisebridge,1
+15,conf_ovt_ovt_1bc7d65a-f852-4611-b9af-a76bc50f4d58_osm_osm_way_157158274,Prizefighter,2
+15,conf_ovt_ovt_24a1b31f-3b44-495c-9494-14c5dab046a2_osm_osm_node_725100831,Biscuits & Blues,10
+15,conf_ovt_ovt_64395e5e-bffa-4c7f-bed5-116886c88a6a_osm_osm_node_1417639584,Top of the Mark,10
+15,conf_ovt_ovt_e6afbdef-74c4-40c3-80fa-bd61a076a43a_osm_osm_node_10158842727,KAIYŌ Rooftop,10
+15,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco,10
+15,conf_ovt_ovt_e9ff8f0c-2db8-4fae-b32d-3c2a3692c6fc_osm_osm_node_61675193,Martuni's,10
+15,conf_ovt_ovt_f07e2551-8eb0-4fb8-acd4-7f5c801ab3ff_fsq_fsq_4c63485179d1e21e255ed815,Roof To Bank,10
+15,conf_ovt_ovt_fb3c29fb-8cc0-440e-8a92-506aaa0f1004_osm_osm_node_298086258,Starlite,10
+16,conf_ovt_ovt_056445df-f5be-43e9-a5d1-53835be7e9eb_osm_osm_node_2308943768,Park Burger,5
+16,conf_ovt_ovt_1503e38b-2ebb-43d6-bef3-70dbbafb5261_osm_osm_node_6554177495,Roosevelt Tamale Parlor,4
+16,conf_ovt_ovt_15d35398-bfeb-42de-97a3-8b397ee57e89_osm_osm_node_4139840846,Los Panchos Restaurant,4
+16,conf_ovt_ovt_16998bc3-db94-442d-b427-f354676f0bc8_osm_osm_node_10633881105,Base Camp,4
+16,conf_ovt_ovt_1aefed45-9799-4366-90b5-1b5d0f15b149_osm_osm_node_9502472075,Ceron Kitchen,1
+16,conf_ovt_ovt_1cb62ed8-3033-4f2f-867b-d1f2a6aaae78_osm_osm_way_256045025,Brenda's French Soul Food,5
+16,conf_ovt_ovt_1d50f361-fe7a-4d16-89aa-a2b140a63664_osm_osm_node_3189528511,Turtle Tower Restaurant,1
+16,conf_ovt_ovt_281cff74-81df-466b-8200-95fce98dc698_osm_osm_node_9397923182,Aliment,1
+16,conf_ovt_ovt_3af889aa-d051-4952-9a12-6e1d9dc4d3c1_osm_osm_node_4625221574,Himalayan Pizza and Momo,5
+16,conf_ovt_ovt_3ce19e82-fb27-4f8a-9eb9-1b860afe1cb9_osm_osm_node_2576592003,The Grove,5
+16,conf_ovt_ovt_474611a1-d869-4002-9fd7-14a087c26380_osm_osm_node_2240869167,Marlowe,1
+16,conf_ovt_ovt_549e526c-d345-4f55-8380-86eff95ec6b1_osm_osm_node_2801831209,The Bureau 510,1
+16,conf_ovt_ovt_5ca605b0-8d5a-43d2-ba31-162b7c4673ba_osm_osm_node_4574293103,The Morris,4
+16,conf_ovt_ovt_5ca66e90-9f7b-47fa-8941-f5249329dfaf_osm_osm_node_2131859543,Bullshead Restaurant,4
+16,conf_ovt_ovt_5f71be3e-2cd2-41f5-9485-4132620c4638_osm_osm_node_5538811227,Parker Potrero,5
+16,conf_ovt_ovt_7aae9fb0-78d9-42a6-9fd8-cc1fe4b5f9e0_osm_osm_node_3764721990,Bistro Central Parc Restaurant,5
+16,conf_ovt_ovt_8b351e74-357e-466f-a8dd-e0cdc3f8a6ac_osm_osm_node_725066744,Pharaohs Mediterranean Sandwiches,4
+16,conf_ovt_ovt_966f6205-e7b6-4b97-83e0-e0ec57d30a91_osm_osm_node_2627676155,Blue Plate,5
+16,conf_ovt_ovt_98f0bf92-54c8-4aea-a225-c123e45fa32e_osm_osm_node_1428535776,The Bird,5
+16,conf_ovt_ovt_9d5e4965-0195-4e46-bdde-0f2852a4008a_osm_osm_node_1224107297,Reem's California Mission,5
+16,conf_ovt_ovt_ade69f8c-844c-4dc0-bd5d-6c88bd4c453e_osm_osm_node_5251303381,Belga,1
+16,conf_ovt_ovt_be8eaa75-42c1-4aaf-91a3-0b5dd59ad98a_osm_osm_node_4927522422,Bell Tower,4
+16,conf_ovt_ovt_dcdde293-b979-45ed-9a0e-3fd6081b2c75_osm_osm_node_1282408826,Lao Table,1
+16,conf_ovt_ovt_e11e503e-e04f-41be-8f2a-23a2f7105724_osm_osm_node_5276121818,Minnie Bell's Soul Movement,10
+17,conf_ovt_ovt_12713331-b53d-4402-870c-537991a46e84_osm_osm_node_10698549700,Urban Ritual,5
+17,conf_ovt_ovt_1ba7ce81-f091-4153-b83e-322d58c72adc_osm_osm_node_3321734312,Alamo Square Cafe,7
+17,conf_ovt_ovt_21da5354-69b9-4e21-a82e-fb62730db7d2_osm_osm_node_4951963981,Cafe Enchante,7
+17,conf_ovt_ovt_31f52684-a688-487a-afc9-06722967f460_osm_osm_node_5271201109,Aracely Cafe,1
+17,conf_ovt_ovt_34ed824a-54c9-439d-9d3e-6eb162550653_osm_osm_node_2786939583,The Mill,1
+17,conf_ovt_ovt_37eb456b-3c61-4550-bb62-7bae26df30ea_osm_osm_node_2338836841,Bean Bag Cafe,1
+17,conf_ovt_ovt_41bce669-8215-494d-b547-e0fb25ec2fea_osm_osm_node_11698616631,Caffe Central,7
+17,conf_ovt_ovt_543a9609-7946-4515-ac10-852558a53b85_osm_osm_node_360463846,Chloe's Cafe,9
+17,conf_ovt_ovt_6466593a-1f96-4f9b-9632-ce8b2c226f4d_osm_osm_node_12637829527,Maison Nico,3
+17,conf_ovt_ovt_70ce3b12-fd36-470b-8359-d4d30258a9cf_osm_osm_node_4616009525,Cassava,10
+17,conf_ovt_ovt_73c7ddee-167d-4b7d-8609-6c9d1c12a59b_osm_osm_node_4735428567,Chica,10
+17,conf_ovt_ovt_892a9bcb-67d4-4d18-b126-5f6fd6619ccb_osm_osm_node_1610994013,Stable Cafe,5
+17,conf_ovt_ovt_8eccd169-c131-42b4-a335-c9a327c841cb_osm_osm_node_3064415733,Caffe Greco,4
+17,conf_ovt_ovt_90fb099b-079c-4dd5-9b8a-41ade72baefc_osm_osm_node_3564515774,New Taraval Cafe,10
+17,conf_ovt_ovt_a2c65b31-7755-4967-aafb-6bff6880e0a5_osm_osm_node_2474058013,Mercury Cafe,2
+17,conf_ovt_ovt_bbcd3fd4-1c94-4afc-afbd-4c2c4efcc30d_osm_osm_node_2321299158,Castro Tarts,5
+17,conf_ovt_ovt_cea514ca-3b14-4bff-b820-b70c08043de1_osm_osm_node_6471379575,Vive La Tarte,5
+17,conf_ovt_ovt_ecc457b5-368e-4e1b-ae55-c0905953fbce_osm_osm_node_351963628,Angel Cafe & Deli,5
+17,conf_ovt_ovt_f7ecdd9d-15d1-4e90-adb6-50d2724e19b2_osm_osm_node_4349256223,Simple Pleasures Cafe,5
+18,conf_ovt_ovt_1ca21e8b-c4ef-47b6-a5b0-8949090e8f45_osm_osm_node_9341171152,California Wine Merchant,10
+18,conf_ovt_ovt_1ee8633d-c85d-436a-bee9-6d0eb5803682_osm_osm_node_1844915443,Press Club,10
+18,conf_ovt_ovt_8b256ff3-b575-41ed-b5fa-c9dbabf2ff13_osm_osm_node_13631146967,Etcetera Wine Bar,6
+18,conf_ovt_ovt_91183431-fe94-4214-b104-15943699b0dc_osm_osm_node_632817679,Binu Bonu,10
+18,conf_ovt_ovt_9a580edb-5043-4b4a-bed1-2365d832c897_osm_osm_node_11149187371,Mission Bay Wine Bar,5
+18,conf_ovt_ovt_9e7a1b1a-1bc7-4899-abd5-bba4edcc170e_osm_osm_node_10558070235,Buddy,10
+18,conf_ovt_ovt_b988f20c-6ac7-4238-90c5-9b277af8e169_osm_osm_node_6426948685,20 Spot,10
+18,conf_ovt_ovt_f2152777-bad6-47d7-93a4-8c84cdbb1a4c_osm_osm_node_9039255113,Bodega,10
+19,conf_ovt_ovt_0c2fa0af-6373-4577-8c3a-e79a27c3bd0c_fsq_fsq_555e58ad498e9137bc49f191,The Midway,7
+19,conf_ovt_ovt_19b2f586-42b5-42d1-8c64-683b396fe7b6_osm_osm_node_3577376253,The Bar on Dolores,2
+19,conf_ovt_ovt_21bb2eb2-b0d2-40aa-bac2-799a7deb663c_osm_osm_node_9536469191,Savoy Tivoli,2
+19,conf_ovt_ovt_25aed143-0f1e-45d7-956c-81a761771557_fsq_fsq_40f71a80f964a520b20a1fe3,Sigmund Stern Grove,1
+19,conf_ovt_ovt_2fe498ef-ba1b-4b8e-aa56-3ded6817dc74_osm_osm_node_1613829038,Yerba Buena Bar,5
+19,conf_ovt_ovt_4ae190ef-8a35-428d-a073-7160f940429f_osm_osm_node_366696563,Belle Cora,3
+19,conf_ovt_ovt_6013236c-2175-4e3c-8cad-27489bd60125_fsq_fsq_4b04cbedf964a520a55622e3,The San Francisco Mint,2
+19,conf_ovt_ovt_6aaa6ab9-3293-42ce-b06b-fe5b55d87135_osm_osm_node_9181815639,Propagation,5
+19,conf_ovt_ovt_702ada40-f1d7-48a4-be61-b926b3af175d_osm_osm_node_8122253956,7th West,3
+19,conf_ovt_ovt_7042a62f-3245-4e92-aa37-d60e54c18c6f_fsq_fsq_4b8dedf1f964a520981333e3,Jazz Heritage Center,2
+19,conf_ovt_ovt_713deea5-a30c-4296-9428-81f5b9c20545_fsq_fsq_52198ce8498e368a4db3288c,Black Market SF,1
+19,conf_ovt_ovt_7d4e77ae-d7ff-4e87-a578-3e3da0105a2c_fsq_fsq_62b3b454ec312448aa8ea9a9,First San Francisco Mint,5
+19,conf_ovt_ovt_93481a49-177a-46a4-bc99-1204edacc1fd_osm_osm_node_2655525665,Goemon Izakaya Bar & Karaoke Lounge,6
+19,conf_ovt_ovt_a072c4cf-c73d-467a-be88-b720296eaa84_osm_osm_node_7044799092,Mr. Tipple's Recording Studio,5
+19,conf_ovt_ovt_b275a8b1-952d-42b9-b0ee-7e9907cfff4b_fsq_fsq_49c33316f964a5205c561fe3,Sweetie's Art Bar,2
+19,conf_ovt_ovt_b32a79fd-a60f-4138-aa95-7b2186ba7669_fsq_fsq_52487ee311d2eacafb8e73ff,Folsom Street Fair,6
+19,conf_ovt_ovt_be40dafe-3087-448d-b5bf-9066dbe9f775_osm_osm_way_29100414,Northstar Cafe,2
+19,conf_ovt_ovt_c359e2e7-a005-406e-9aa7-e933663fe356_fsq_fsq_500f4767067d91fe912217aa,Palace of Fine Arts Lagoon,2
+19,conf_ovt_ovt_cdae594e-e1f9-46dd-901b-d8b30ea97619_osm_osm_way_30896932,Spreckles Temple Of Music Golden Gate Park,1
+19,conf_ovt_ovt_d43f90c9-830e-4c1b-b496-5a33521ce3f7_osm_osm_node_6831790677,The Hearth,3
+19,conf_ovt_ovt_e50f59e6-654f-46e0-ab56-6fd1512c0747_osm_osm_node_5182461992,Peacock Lounge,1
+19,conf_ovt_ovt_e9b326aa-d514-4450-a293-39c7df739bcf_osm_osm_node_2317662705,El Rio,5
+19,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco,5
+19,conf_ovt_ovt_ecccc247-739c-4e83-859f-c53c3c8c3074_osm_osm_node_2249505215,Murphy's Pub,3
+20,conf_ovt_ovt_0c2fa0af-6373-4577-8c3a-e79a27c3bd0c_fsq_fsq_555e58ad498e9137bc49f191,The Midway,10
+20,conf_ovt_ovt_25aed143-0f1e-45d7-956c-81a761771557_fsq_fsq_40f71a80f964a520b20a1fe3,Sigmund Stern Grove,10
+20,conf_ovt_ovt_3539c4d4-fe50-4975-a544-45d80a08ce15_fsq_fsq_4ec6e5ff5c5ce271bce0890d,Sphinx,8
+20,conf_ovt_ovt_a072c4cf-c73d-467a-be88-b720296eaa84_osm_osm_node_7044799092,Mr. Tipple's Recording Studio,2
+20,conf_ovt_ovt_cdae594e-e1f9-46dd-901b-d8b30ea97619_osm_osm_way_30896932,Spreckles Temple Of Music Golden Gate Park,10
+20,conf_ovt_ovt_e50f59e6-654f-46e0-ab56-6fd1512c0747_osm_osm_node_5182461992,Peacock Lounge,10
+21,conf_ovt_ovt_0a93bac3-19cb-4abe-a9d1-d0b8bb4541a0_osm_osm_node_4143685674,Pagan Idol,2
+21,conf_ovt_ovt_1bbb63eb-daf4-4dc8-96ff-80a6863c7c07_osm_osm_node_9596331675,Powerhouse,2
+21,conf_ovt_ovt_3316ae7e-26ef-4172-a6d7-e352ca0fd877_fsq_fsq_5410e888498ef5b485c67a99,Mission Tango,7
+21,conf_ovt_ovt_474b0dd9-dbc4-44c3-855d-ab937d1a4126_osm_osm_node_10144926630,Top SF BBQ,3
+21,conf_ovt_ovt_512c17e1-d0ef-46a2-b9c3-f3ca38f4d41d_osm_osm_node_2318141886,Pizzalicious,10
+21,conf_ovt_ovt_63413983-1454-4b4e-a04d-c74cfc683d06_osm_osm_node_4839249796,Horsefeather,10
+21,conf_ovt_ovt_73c7ddee-167d-4b7d-8609-6c9d1c12a59b_osm_osm_node_4735428567,Chica,10
+21,conf_ovt_ovt_810aa7db-e37a-4988-8c87-4a64b42ad27e_osm_osm_node_725066841,Rye,10
+21,conf_ovt_ovt_8b0b65b2-46f2-4164-942e-594b524e1ac7_osm_osm_node_2814613117,Bix,10
+21,conf_ovt_ovt_90be5341-6c85-450f-95aa-dfcc5c5b2b19_osm_osm_node_3238413661,Una Pizza Napoletana,10
+21,conf_ovt_ovt_953626a7-e856-415a-b71a-d538040f3fa3_osm_osm_node_3711137985,The Peach,7
+21,conf_ovt_ovt_baf4acc3-b300-4b03-97ea-bf9df42009bf_osm_osm_way_32864112,Bamboo Asia,7
+21,conf_ovt_ovt_be8eaa75-42c1-4aaf-91a3-0b5dd59ad98a_osm_osm_node_4927522422,Bell Tower,10
+21,conf_ovt_ovt_c79ab8f0-10e9-4cae-87a4-63e2c543671a_osm_osm_node_4017234689,SF Hole in the Wall Catering,10
+21,conf_ovt_ovt_cdd909b9-69b0-478c-9276-03bd87a74c62_osm_osm_node_647656860,Mythic Pizza,10
+21,conf_ovt_ovt_e4b651a0-74bf-4e7f-a5d8-90e313568d2b_osm_osm_node_11777394327,Hole In the Wall Saloon,2
+21,conf_ovt_ovt_e7e34b9b-1521-4711-8088-22af7267b88c_fsq_fsq_9e9b9242541745c7ad471d76,Samsome,7
+21,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco,10
+21,conf_ovt_ovt_e9ff8f0c-2db8-4fae-b32d-3c2a3692c6fc_osm_osm_node_61675193,Martuni's,3
+21,conf_ovt_ovt_ed677894-6c85-4c2d-810f-69f91a292325_osm_osm_node_647656805,Indian Oven Restaurant,10
+22,conf_ovt_ovt_058dba48-33e7-4ee8-ac5a-ae98fa7bdba8_osm_osm_node_968355561,Cafe XO,2
+22,conf_ovt_ovt_0ca36001-1e85-48b4-b085-f0433e9d06d1_osm_osm_node_6983779169,Pearl 6101,8
+22,conf_ovt_ovt_1ba7ce81-f091-4153-b83e-322d58c72adc_osm_osm_node_3321734312,Alamo Square Cafe,1
+22,conf_ovt_ovt_3e7c74b3-d443-465d-a46c-e1775218fba5_osm_osm_node_10279460824,Wildseed,7
+22,conf_ovt_ovt_4781eee9-41d5-46c4-817d-78a8e7dfb9f2_osm_osm_node_2655525613,Han Il Kwan,1
+22,conf_ovt_ovt_5f50665b-8868-42a6-a5b6-697a4fe9bb90_osm_osm_node_825967002,Swan Oyster Depot,8
+22,conf_ovt_ovt_725e383c-992c-4747-a329-08db51168d81_osm_osm_node_12900325202,Rikki’s,1
+22,conf_ovt_ovt_7b3f103c-9969-4e58-a428-b2b28ea057d0_osm_osm_node_7671115301,Aiso,8
+22,conf_ovt_ovt_892a9bcb-67d4-4d18-b126-5f6fd6619ccb_osm_osm_node_1610994013,Stable Cafe,2
+22,conf_ovt_ovt_9cbccad8-27a3-4c77-8e33-ca91a2a29643_osm_osm_node_9603782969,The Pawn Shop,2
+22,conf_ovt_ovt_ac3a5356-de34-48b1-833c-94df29f12015_osm_osm_node_61690921,Comstock Saloon,1
+22,conf_ovt_ovt_b3697aa1-caa7-4aae-a6b4-a94293c503d1_osm_osm_node_334976777,Caffe Sport,1
+22,conf_ovt_ovt_c696f8b7-797c-4f05-906d-9a348775431e_osm_osm_node_6701950549,Tommy's Mexican Restaurant,1
+22,conf_ovt_ovt_cd0076ed-62f7-46b5-877b-23e4a80223e6_osm_osm_node_3442537168,Dirty Habit,1
+22,conf_ovt_ovt_e11e503e-e04f-41be-8f2a-23a2f7105724_osm_osm_node_5276121818,Minnie Bell's Soul Movement,5
+22,conf_ovt_ovt_e8d87210-f16d-46fa-bc17-74fb3a1e6103_osm_osm_node_4010366889,Burma Love,1
+23,conf_ovt_ovt_626853d7-85f0-4771-88a7-1ae52fbe81ac_fsq_fsq_49b86ef3f964a52043531fe3,Potrero Del Sol Park,10
+23,conf_ovt_ovt_67279c53-c01a-43fb-a812-95599e786786_fsq_fsq_4aaeb09bf964a520f16220e3,24th & York Mini Park,10
+23,conf_ovt_ovt_8294b36a-e297-4ad3-864e-8bf300c2913e_fsq_fsq_594dc78d037be13aa5a864e3,In Chan Kaajal Park,10
+23,conf_ovt_ovt_9937c15d-3823-4fb1-aa5b-40235c94fc11_fsq_fsq_4a84f3bbf964a520f1fd1fe3,Mission Playground Park,10
+23,conf_ovt_ovt_f018c958-ac48-4795-bc27-2595bfc453a4_fsq_fsq_572e5d17498e8844854d25b4,17th & Folsom Park,10
+24,conf_ovt_ovt_0e9a6b00-3dfb-4ce2-9939-0d7aa0721a56_fsq_fsq_44202b4ef964a52086311fe3,Cartoon Art Museum,1
+24,conf_ovt_ovt_30175ded-af07-4cfc-90e1-0656ffe70d83_osm_osm_way_41692824,San Francisco Museum of Modern Art,10
+24,conf_ovt_ovt_37cec5d2-9a30-448a-b7bd-0db0916b894c_osm_osm_node_386591692,San Francisco Railway Museum,10
+24,conf_ovt_ovt_429760b0-fd53-4def-b9df-bfe735265508_osm_osm_node_621529017,Exploratorium,10
+24,conf_ovt_ovt_5e4b22b7-b367-4416-98e5-5212a5fb9256_osm_osm_node_368166365,Musée Mécanique,10
+24,conf_ovt_ovt_634bcaf5-d5c4-4ae9-b471-05fe36830f3b_fsq_fsq_4698e043f964a520f0481fe3,San Francisco Cable Car Museum,10
+24,conf_ovt_ovt_6519db9a-2eaa-47f0-a61d-31d3147abbaf_osm_osm_way_28695389,California Academy of Sciences,10
+24,conf_ovt_ovt_813b904c-6b32-41ff-954f-8d7a91d7b0e2_osm_osm_node_5038430321,Cartoon Art Museum,9
+24,conf_ovt_ovt_8883764a-43ff-4a47-9b46-301d3d39709f_fsq_fsq_74af22d798fb4afa13414b3f,California Academy of Sciences,10
+24,conf_ovt_ovt_8e43e3b6-736a-480b-a89f-f144a6e00042_fsq_fsq_43601880f964a5202e291fe3,Asian Art Museum,10
+24,conf_ovt_ovt_9d5d268d-5396-4425-9ba0-bc9fdb8be905_osm_osm_relation_1652482,de Young Museum,10
+24,conf_ovt_ovt_b5b2c173-4ad6-40ba-8ee0-0feb68d108ae_osm_osm_way_288340246,The Walt Disney Family Museum,10
+24,conf_ovt_ovt_e304ad8b-edde-4395-a232-8f4e185cfbd4_fsq_fsq_4f7e27cae4b02164d8eb7980,Kimball Natural History Museum,10
+24,conf_ovt_ovt_e9640cdb-cc78-45f0-a95b-c77139e3b039_fsq_fsq_4ba550bef964a520cef938e3,San Francisco Museum of Craft and Design,10
+24,conf_ovt_ovt_ec70fab8-1b50-4206-bb3a-38a0e9be7e88_fsq_fsq_5aceafe50457b720f2d5b661,San Francisco Museum,10
+24,conf_ovt_ovt_f00ca16b-7cc8-4a0b-9083-3a25d30f56a8_osm_osm_way_36950438,San Francisco Fire Department Museum,10
+25,conf_ovt_ovt_0240dc3c-ecf2-4839-b6d5-56337ba763b7_fsq_fsq_51f32b2a498e37a1b68abf67,Et Al Gallery,10
+25,conf_ovt_ovt_8dd32445-d1c2-4db9-89b4-f62dc4d4b80f_osm_osm_way_562137990,Luna Rienne Gallery,10
+25,conf_ovt_ovt_9a6197be-caab-4188-ac8d-0fd402428757_osm_osm_node_13062333961,City Art Cooperative Gallery,10
+25,conf_ovt_ovt_9e506cd5-4988-46bd-8f98-3a82c294a830_fsq_fsq_45f440c7f964a520f9431fe3,a.Muse Gallery,10
+25,conf_ovt_ovt_cc7104c6-3b7e-4035-a81f-7acd7479ff28_osm_osm_node_12996561467,Catharine Clark Gallery,10
+26,conf_ovt_ovt_2724685c-3d71-4e8f-bcff-08950b36b3f8_fsq_fsq_54bda676498e7edbd56b4b6f,Deforest Stairs,10
+26,conf_ovt_ovt_51cdf9a4-a6fc-4a4f-922d-206594484fba_fsq_fsq_50b3b3a1e4b02d25ae922ff3,Iron Alley Steps,8
+26,conf_ovt_ovt_65262af2-5f0a-4895-8eff-8ef99f1c3c8a_fsq_fsq_4d32102c5017a093ee9f459b,Lower Great Highway,10
+26,conf_ovt_ovt_94a35b03-2d5e-4e8f-bc91-556a312ce1a9_fsq_fsq_4f4a8601e4b0bd57abf13d5f,Ocean Beach Trail,10
+26,conf_ovt_ovt_d13a2c70-c828-41bf-983d-1aa030ae9c15_osm_osm_way_48162926,Greenwich Steps,10
+26,conf_ovt_ovt_d25a5b79-ad8d-4d3e-8d1e-ee499deb5be7_fsq_fsq_4cc7af4a7be6548119ae2923,Interior Greenbelt,1
+26,conf_ovt_ovt_d3742131-dce7-4f28-b78b-ad200aae4150_osm_osm_relation_20817114,16th Avenue Tiled Steps,10
+27,conf_ovt_ovt_166cad2a-34ef-422a-a47b-bc8621148405_osm_osm_node_410845445,Another Cafe,10
+27,conf_ovt_ovt_6aa6b632-0f54-4ce6-836f-d0045f778eb6_osm_osm_node_10049432623,Spro Coffeelab,10
+27,conf_ovt_ovt_a2c65b31-7755-4967-aafb-6bff6880e0a5_osm_osm_node_2474058013,Mercury Cafe,10
+27,conf_ovt_ovt_c71d3570-8857-4733-938f-301c60cfc2f3_osm_osm_node_6326615990,Andytown Coffee Roasters,10
+27,conf_ovt_ovt_d99cc1ed-4b23-412d-bb7e-c075f98a1f67_osm_osm_node_5061128432,Andytown Coffee Roasters,10
+28,conf_ovt_ovt_34ed824a-54c9-439d-9d3e-6eb162550653_osm_osm_node_2786939583,The Mill,4
+28,conf_ovt_ovt_543a9609-7946-4515-ac10-852558a53b85_osm_osm_node_360463846,Chloe's Cafe,3
+28,conf_ovt_ovt_608fa6ca-22dd-4cbd-ae90-dae0fa49c750_osm_osm_node_3663863508,Mario's Bohemian Cigar Store Cafe,3
+28,conf_ovt_ovt_6466593a-1f96-4f9b-9632-ce8b2c226f4d_osm_osm_node_12637829527,Maison Nico,9
+28,conf_ovt_ovt_70ce3b12-fd36-470b-8359-d4d30258a9cf_osm_osm_node_4616009525,Cassava,7
+28,conf_ovt_ovt_8eccd169-c131-42b4-a335-c9a327c841cb_osm_osm_node_3064415733,Caffe Greco,3
+28,conf_ovt_ovt_90fb099b-079c-4dd5-9b8a-41ade72baefc_osm_osm_node_3564515774,New Taraval Cafe,6
+28,conf_ovt_ovt_985ff676-9a4b-40b1-a1ff-789072450927_osm_osm_node_4360378092,Tartine Manufactory,10
+28,conf_ovt_ovt_9f3b7342-81e0-4145-a28f-06be27d1f843_osm_osm_node_3409669041,Sutter Cafe,1
+28,conf_ovt_ovt_b5495e34-c536-4278-b0e0-f96a000ecfc8_osm_osm_node_3455075355,Cafe du Soleil,4
+29,conf_ovt_ovt_0e3e8482-7416-4ccc-860f-0596b037dc3a_osm_osm_node_2655466372,Nopalito,10
+29,conf_ovt_ovt_15d35398-bfeb-42de-97a3-8b397ee57e89_osm_osm_node_4139840846,Los Panchos Restaurant,10
+29,conf_ovt_ovt_69512d2b-a582-4f58-8b4f-bc33bbe4e612_osm_osm_way_261292748,Nopa,10
+29,conf_ovt_ovt_9d5e4965-0195-4e46-bdde-0f2852a4008a_osm_osm_node_1224107297,Reem's California Mission,10
+29,conf_ovt_ovt_e11e503e-e04f-41be-8f2a-23a2f7105724_osm_osm_node_5276121818,Minnie Bell's Soul Movement,10
+30,conf_ovt_ovt_273fe980-9459-484a-913b-a760e5ccca3c_osm_osm_node_10653835782,Taqueria El Farolito,5
+30,conf_ovt_ovt_5ee23034-ca7b-4915-a118-445113833940_osm_osm_node_1974596596,Taquería El Farolito,10
+30,conf_ovt_ovt_aaf50ea3-817a-49b7-af92-eea93c4653f2_osm_osm_node_3202476750,La Taqueria,10
+30,conf_ovt_ovt_c57fd103-9813-43e1-858f-0d38a085f1ac_osm_osm_node_9998789022,Taqueria Vallarta,5
+30,conf_ovt_ovt_f8fac262-a56c-40f3-aa45-6c0383670449_osm_osm_node_2485515167,Taqueria Cancun,10
+30,seed_elfarolito_mission,El Farolito,10
+31,conf_ovt_ovt_08b1deba-2ecf-41b5-9cee-97dbb0094061_osm_osm_node_13393504106,Casa De La Condesa Restaurant,1
+31,conf_ovt_ovt_16998bc3-db94-442d-b427-f354676f0bc8_osm_osm_node_10633881105,Base Camp,6
+31,conf_ovt_ovt_1736a84f-8df1-4d34-85c3-78812b1356e6_osm_osm_node_4533350891,El Techo,10
+31,conf_ovt_ovt_31864ff8-3f80-4bfb-8995-00d1158c8819_osm_osm_node_2639373746,Salmon Bar,8
+31,conf_ovt_ovt_31b57eb1-dc6a-4d36-a346-ee80c1f084d5_osm_osm_node_2131700907,Flour + Water,2
+31,conf_ovt_ovt_31be11b3-011a-408b-9b67-9d0fef38b49c_osm_osm_node_2454979580,The Sycamore,1
+31,conf_ovt_ovt_508ee183-672e-49f1-a2f4-45094ca0551c_osm_osm_node_10600380560,Bar TZA,1
+31,conf_ovt_ovt_5adde7f8-3d80-4944-af09-749a8bef7c49_osm_osm_node_9867164488,Hamburger Project,4
+31,conf_ovt_ovt_69cb5ad4-1d6f-4033-8260-5eb34456dbbf_osm_osm_node_4117252907,El Castillito,1
+31,conf_ovt_ovt_79b97819-f56d-4c9b-aa61-c82ad0adb749_osm_osm_node_10600380562,Cafe La Taza,1
+31,conf_ovt_ovt_8cf18400-dec9-4554-9299-071b2aff0665_osm_osm_node_6780339985,Barberio Osteria,10
+31,conf_ovt_ovt_92e5ee0f-9452-4ed4-b0a6-85faad4433bb_osm_osm_node_2052391118,Cafe La Boheme,4
+31,conf_ovt_ovt_9d5e4965-0195-4e46-bdde-0f2852a4008a_osm_osm_node_1224107297,Reem's California Mission,6
+31,conf_ovt_ovt_aaf50ea3-817a-49b7-af92-eea93c4653f2_osm_osm_node_3202476750,La Taqueria,1
+31,conf_ovt_ovt_b56b7b6b-0869-4e92-9c27-9e73e1e4e73f_osm_osm_node_4148116889,Prubechu,8
+31,conf_ovt_ovt_bd336ceb-1929-441b-aa31-58b62e7356de_osm_osm_node_2612989373,Dolores Park Cafe,9
+31,conf_ovt_ovt_c2e0f26e-c0ec-4fc2-9578-97c05eaacd92_osm_osm_node_2657930588,Good Good Culture Club,7
+31,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco,4
+32,conf_ovt_ovt_30175ded-af07-4cfc-90e1-0656ffe70d83_osm_osm_way_41692824,San Francisco Museum of Modern Art,10
+32,conf_ovt_ovt_37cec5d2-9a30-448a-b7bd-0db0916b894c_osm_osm_node_386591692,San Francisco Railway Museum,10
+32,conf_ovt_ovt_3f279f57-7557-4399-96e6-3357454c0beb_osm_osm_way_705309578,Randall Museum,10
+32,conf_ovt_ovt_429760b0-fd53-4def-b9df-bfe735265508_osm_osm_node_621529017,Exploratorium,10
+32,conf_ovt_ovt_634bcaf5-d5c4-4ae9-b471-05fe36830f3b_fsq_fsq_4698e043f964a520f0481fe3,San Francisco Cable Car Museum,10
+32,conf_ovt_ovt_6519db9a-2eaa-47f0-a61d-31d3147abbaf_osm_osm_way_28695389,California Academy of Sciences,10
+32,conf_ovt_ovt_8883764a-43ff-4a47-9b46-301d3d39709f_fsq_fsq_74af22d798fb4afa13414b3f,California Academy of Sciences,10
+32,conf_ovt_ovt_9d5d268d-5396-4425-9ba0-bc9fdb8be905_osm_osm_relation_1652482,de Young Museum,10
+32,conf_ovt_ovt_b5b2c173-4ad6-40ba-8ee0-0feb68d108ae_osm_osm_way_288340246,The Walt Disney Family Museum,10
+32,conf_ovt_ovt_e304ad8b-edde-4395-a232-8f4e185cfbd4_fsq_fsq_4f7e27cae4b02164d8eb7980,Kimball Natural History Museum,10
+32,conf_ovt_ovt_e9640cdb-cc78-45f0-a95b-c77139e3b039_fsq_fsq_4ba550bef964a520cef938e3,San Francisco Museum of Craft and Design,10
+32,conf_ovt_ovt_ec70fab8-1b50-4206-bb3a-38a0e9be7e88_fsq_fsq_5aceafe50457b720f2d5b661,San Francisco Museum,10
+33,conf_ovt_ovt_5a180d56-0671-4e60-aeb8-1f2c1dd8c06a_osm_osm_node_761916174,The Nosh Box,10
+33,conf_ovt_ovt_7c226358-c17a-47a6-8404-257c0ca0b4e7_osm_osm_node_4693634741,Cafe Réveille,10
+33,conf_ovt_ovt_b5495e34-c536-4278-b0e0-f96a000ecfc8_osm_osm_node_3455075355,Cafe du Soleil,10
+33,conf_ovt_ovt_cce59eae-32e5-4d85-b04c-976a0b4de021_fsq_fsq_4bafe929f964a520df2a3ce3,Harrison Park,10
+33,conf_ovt_ovt_d35a200a-9703-4ff2-8bcd-fb7acf14a36a_osm_osm_node_4249436492,Mo'z Cafe,10
+34,conf_ovt_ovt_0e0f7467-bd58-478e-b908-1c267158fb87_osm_osm_node_528511748,Delirium,1
+34,conf_ovt_ovt_1149cc5c-4c2a-4748-a28c-ec5ffc23bf62_osm_osm_node_12228393349,Shuggie's Trash Pie and Natural Wine,5
+34,conf_ovt_ovt_22c2c7ec-fde8-493f-a5a0-37dddda2412c_osm_osm_node_4534868891,Lazy Bear,10
+34,conf_ovt_ovt_27d1b04b-0fd9-46d1-b913-5d4baecd365e_osm_osm_node_10653584704,La Palma Mexicatessen,2
+34,conf_ovt_ovt_27db99a2-3745-4d4d-b7cf-9b4add727925_osm_osm_node_10652851800,Punjab Restaurant,2
+34,conf_ovt_ovt_31b57eb1-dc6a-4d36-a346-ee80c1f084d5_osm_osm_node_2131700907,Flour + Water,2
+34,conf_ovt_ovt_33f8c6c5-a7cb-4cc4-aab1-9f02a8b5a6b1_osm_osm_node_9735934439,Sons & Daughters,7
+34,conf_ovt_ovt_5ca605b0-8d5a-43d2-ba31-162b7c4673ba_osm_osm_node_4574293103,The Morris,8
+34,conf_ovt_ovt_5ee23034-ca7b-4915-a118-445113833940_osm_osm_node_1974596596,Taquería El Farolito,3
+34,conf_ovt_ovt_7b3f103c-9969-4e58-a428-b2b28ea057d0_osm_osm_node_7671115301,Aiso,7
+34,conf_ovt_ovt_8c0f3eab-a3bf-41fc-a823-d08b7b0a7788_osm_osm_node_3881440383,Mission Street Oyster Bar,2
+34,conf_ovt_ovt_985ff676-9a4b-40b1-a1ff-789072450927_osm_osm_node_4360378092,Tartine Manufactory,4
+34,conf_ovt_ovt_99a95dbc-e347-48c5-a68a-d3bf1e13e2bb_osm_osm_node_4534900789,Rich Table,2
+34,conf_ovt_ovt_9d5e4965-0195-4e46-bdde-0f2852a4008a_osm_osm_node_1224107297,Reem's California Mission,7
+34,conf_ovt_ovt_a8e66b32-109e-4e46-a029-15a921d46eed_osm_osm_way_260946370,Penny Roma,10
+34,conf_ovt_ovt_aaf50ea3-817a-49b7-af92-eea93c4653f2_osm_osm_node_3202476750,La Taqueria,10
+34,conf_ovt_ovt_ab81ba26-c3c2-49a1-85fe-b66539a7d2fb_osm_osm_node_4139840855,Taqueria Cancun,2
+34,conf_ovt_ovt_b5223d93-3011-4f55-a6aa-23b256c89d01_osm_osm_node_2059371794,Old Jerusalem Restaurant,8
+34,conf_ovt_ovt_c3df868a-4131-41f6-8399-7374d127e2fb_osm_osm_node_774058148,Mission Bar,7
+34,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco,7
+34,conf_ovt_ovt_f06c67ce-62d8-4a69-82fe-3a8bb0665d65_osm_osm_node_1914749996,Holy Water,1
+34,conf_ovt_ovt_f6e5584e-1bf7-4b74-8d91-1991c9e2efec_osm_osm_node_10635333073,True Laurel,1
+35,conf_ovt_ovt_0ca36001-1e85-48b4-b085-f0433e9d06d1_osm_osm_node_6983779169,Pearl 6101,4
+35,conf_ovt_ovt_4781eee9-41d5-46c4-817d-78a8e7dfb9f2_osm_osm_node_2655525613,Han Il Kwan,1
+35,conf_ovt_ovt_5f50665b-8868-42a6-a5b6-697a4fe9bb90_osm_osm_node_825967002,Swan Oyster Depot,4
+35,conf_ovt_ovt_69512d2b-a582-4f58-8b4f-bc33bbe4e612_osm_osm_way_261292748,Nopa,7
+35,conf_ovt_ovt_8b0b65b2-46f2-4164-942e-594b524e1ac7_osm_osm_node_2814613117,Bix,9
+35,conf_ovt_ovt_8c0ad014-e992-4763-8073-bb9c109bfa0f_osm_osm_node_822484002,The Painted Ladies,6
+35,conf_ovt_ovt_98f0bf92-54c8-4aea-a225-c123e45fa32e_osm_osm_node_1428535776,The Bird,4
+35,conf_ovt_ovt_9cbccad8-27a3-4c77-8e33-ca91a2a29643_osm_osm_node_9603782969,The Pawn Shop,1
+35,conf_ovt_ovt_9e58c00c-f9bf-4dbf-9fbc-8fa1ef85f53f_osm_osm_node_4196313093,R & G Lounge,1
+35,conf_ovt_ovt_aaf50ea3-817a-49b7-af92-eea93c4653f2_osm_osm_node_3202476750,La Taqueria,3
+35,conf_ovt_ovt_db1b7674-6e78-44a5-b787-db3085af55f6_fsq_fsq_506bb843e4b00199d676e364,Alcatraz,10
+36,conf_ovt_ovt_09768ea9-ad78-4dcd-8ba3-73dea1dc6b03_osm_osm_node_808884914,Mellis Cafe,6
+36,conf_ovt_ovt_0ca36001-1e85-48b4-b085-f0433e9d06d1_osm_osm_node_6983779169,Pearl 6101,1
+36,conf_ovt_ovt_3e7c74b3-d443-465d-a46c-e1775218fba5_osm_osm_node_10279460824,Wildseed,2
+36,conf_ovt_ovt_40c4115f-a5e8-403d-b492-255ee6e84d42_osm_osm_node_265506505,Pop's Bar,1
+36,conf_ovt_ovt_633cfa51-c844-4617-9da2-70b556578b6b_osm_osm_way_169204244,Rintaro,3
+36,conf_ovt_ovt_73c7ddee-167d-4b7d-8609-6c9d1c12a59b_osm_osm_node_4735428567,Chica,3
+36,conf_ovt_ovt_8b0b65b2-46f2-4164-942e-594b524e1ac7_osm_osm_node_2814613117,Bix,7
+36,conf_ovt_ovt_953626a7-e856-415a-b71a-d538040f3fa3_osm_osm_node_3711137985,The Peach,1
+36,conf_ovt_ovt_a8e66b32-109e-4e46-a029-15a921d46eed_osm_osm_way_260946370,Penny Roma,2
+36,conf_ovt_ovt_b4ee4586-b9b8-44f5-a13f-c3ed2cd87181_osm_osm_node_4839249789,Madrone Art Bar,8
+36,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco,9
+36,conf_ovt_ovt_e9ff8f0c-2db8-4fae-b32d-3c2a3692c6fc_osm_osm_node_61675193,Martuni's,7
+37,conf_ovt_ovt_004c8292-2535-4b07-9ec5-e0d27b3d963a_osm_osm_way_257802450,House of Prime Rib,10
+37,conf_ovt_ovt_01218463-9a8c-43b7-8732-2fc01c335494_osm_osm_way_505189954,San Ho Won,9
+37,conf_ovt_ovt_1149cc5c-4c2a-4748-a28c-ec5ffc23bf62_osm_osm_node_12228393349,Shuggie's Trash Pie and Natural Wine,8
+37,conf_ovt_ovt_406d5af7-de0a-43b5-a9ed-a2e61ec418a0_osm_osm_node_5901220650,The Richmond,1
+37,conf_ovt_ovt_4227eaa5-8b00-40e1-9e3e-989c3838e826_osm_osm_node_4238459892,Ambrosia Bakery,10
+37,conf_ovt_ovt_4781eee9-41d5-46c4-817d-78a8e7dfb9f2_osm_osm_node_2655525613,Han Il Kwan,4
+37,conf_ovt_ovt_5f50665b-8868-42a6-a5b6-697a4fe9bb90_osm_osm_node_825967002,Swan Oyster Depot,10
+37,conf_ovt_ovt_5fac521f-84b5-4ed6-afdf-2e524261a086_osm_osm_node_994218560,Rin's Thai,4
+37,conf_ovt_ovt_633cfa51-c844-4617-9da2-70b556578b6b_osm_osm_way_169204244,Rintaro,10
+37,conf_ovt_ovt_69512d2b-a582-4f58-8b4f-bc33bbe4e612_osm_osm_way_261292748,Nopa,10
+37,conf_ovt_ovt_73c7ddee-167d-4b7d-8609-6c9d1c12a59b_osm_osm_node_4735428567,Chica,10
+37,conf_ovt_ovt_7b3f103c-9969-4e58-a428-b2b28ea057d0_osm_osm_node_7671115301,Aiso,10
+37,conf_ovt_ovt_8b0b65b2-46f2-4164-942e-594b524e1ac7_osm_osm_node_2814613117,Bix,10
+37,conf_ovt_ovt_90968acf-2c9d-4ea1-acea-39b204b8780f_osm_osm_way_332229903,Maru Sushi,9
+37,conf_ovt_ovt_90be5341-6c85-450f-95aa-dfcc5c5b2b19_osm_osm_node_3238413661,Una Pizza Napoletana,1
+37,conf_ovt_ovt_9e5787ae-2e0d-472c-bd85-5e0963eddaf5_fsq_fsq_4b8d9c3cf964a520170433e3,Marin Headlands,10
+37,conf_ovt_ovt_aaf50ea3-817a-49b7-af92-eea93c4653f2_osm_osm_node_3202476750,La Taqueria,10
+37,conf_ovt_ovt_ae2af591-b565-463d-a60e-e607ddd01366_osm_osm_way_263242710,Copra,9
+37,conf_ovt_ovt_c119d230-a9ee-4a79-ae0b-bc1a8d94b1c1_osm_osm_node_5893605749,Good Luck Dim Sum,10
+37,conf_ovt_ovt_cfe15318-0cea-486f-a6f6-9bc00f61c05f_osm_osm_node_4436674292,Benu,10
+37,conf_ovt_ovt_e11e503e-e04f-41be-8f2a-23a2f7105724_osm_osm_node_5276121818,Minnie Bell's Soul Movement,1
+37,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco,10
+37,conf_ovt_ovt_e9ff8f0c-2db8-4fae-b32d-3c2a3692c6fc_osm_osm_node_61675193,Martuni's,1
+38,conf_ovt_ovt_004c8292-2535-4b07-9ec5-e0d27b3d963a_osm_osm_way_257802450,House of Prime Rib,9
+38,conf_ovt_ovt_0ca36001-1e85-48b4-b085-f0433e9d06d1_osm_osm_node_6983779169,Pearl 6101,1
+38,conf_ovt_ovt_1503e38b-2ebb-43d6-bef3-70dbbafb5261_osm_osm_node_6554177495,Roosevelt Tamale Parlor,1
+38,conf_ovt_ovt_15d35398-bfeb-42de-97a3-8b397ee57e89_osm_osm_node_4139840846,Los Panchos Restaurant,1
+38,conf_ovt_ovt_16998bc3-db94-442d-b427-f354676f0bc8_osm_osm_node_10633881105,Base Camp,1
+38,conf_ovt_ovt_406d5af7-de0a-43b5-a9ed-a2e61ec418a0_osm_osm_node_5901220650,The Richmond,9
+38,conf_ovt_ovt_4227eaa5-8b00-40e1-9e3e-989c3838e826_osm_osm_node_4238459892,Ambrosia Bakery,9
+38,conf_ovt_ovt_51045d75-3456-4bd8-9e7e-73f06b75d510_osm_osm_node_1629213217,Bini's Kitchen,1
+38,conf_ovt_ovt_549982e7-d303-4890-a87a-44ca2427c2d1_osm_osm_node_6290506856,Farmhouse Kitchen Thai Cuisine,1
+38,conf_ovt_ovt_5f50665b-8868-42a6-a5b6-697a4fe9bb90_osm_osm_node_825967002,Swan Oyster Depot,9
+38,conf_ovt_ovt_69512d2b-a582-4f58-8b4f-bc33bbe4e612_osm_osm_way_261292748,Nopa,9
+38,conf_ovt_ovt_69daeabe-cf1a-4fae-bbf1-3c8d8db4b0fd_osm_osm_node_2403912708,Ernest,9
+38,conf_ovt_ovt_73c7ddee-167d-4b7d-8609-6c9d1c12a59b_osm_osm_node_4735428567,Chica,10
+38,conf_ovt_ovt_7b3f103c-9969-4e58-a428-b2b28ea057d0_osm_osm_node_7671115301,Aiso,9
+38,conf_ovt_ovt_8b65d2c1-d3b7-4a93-8305-fdc7159af2aa_osm_osm_node_11699762312,Z Zoul Cafe,1
+38,conf_ovt_ovt_90be5341-6c85-450f-95aa-dfcc5c5b2b19_osm_osm_node_3238413661,Una Pizza Napoletana,9
+38,conf_ovt_ovt_98f0bf92-54c8-4aea-a225-c123e45fa32e_osm_osm_node_1428535776,The Bird,1
+38,conf_ovt_ovt_9d5e4965-0195-4e46-bdde-0f2852a4008a_osm_osm_node_1224107297,Reem's California Mission,10
+38,conf_ovt_ovt_a8e66b32-109e-4e46-a029-15a921d46eed_osm_osm_way_260946370,Penny Roma,9
+38,conf_ovt_ovt_aaf50ea3-817a-49b7-af92-eea93c4653f2_osm_osm_node_3202476750,La Taqueria,9
+38,conf_ovt_ovt_ae2af591-b565-463d-a60e-e607ddd01366_osm_osm_way_263242710,Copra,9
+38,conf_ovt_ovt_c119d230-a9ee-4a79-ae0b-bc1a8d94b1c1_osm_osm_node_5893605749,Good Luck Dim Sum,9
+38,conf_ovt_ovt_cfe15318-0cea-486f-a6f6-9bc00f61c05f_osm_osm_node_4436674292,Benu,9
+38,conf_ovt_ovt_d71033a5-da0a-4364-adf7-1ba064a48e16_osm_osm_node_3702219083,Tony's Pizza Napoletana,9
+38,conf_ovt_ovt_e11e503e-e04f-41be-8f2a-23a2f7105724_osm_osm_node_5276121818,Minnie Bell's Soul Movement,9
+38,conf_ovt_ovt_e4db444b-630e-42af-a462-549ffd82824e_osm_osm_node_4364025826,Mister Jiu's,9
+39,conf_ovt_ovt_0fa5f00b-fbf6-44b6-b9a9-94c822b4b7e2_osm_osm_node_1493721688,Lookout,7
+39,conf_ovt_ovt_17ba766e-9832-4a79-9b7b-40de759e4569_osm_osm_node_5538811245,Blooms Saloon,3
+39,conf_ovt_ovt_1ade4721-15b5-44e8-a383-7221da11a25d_osm_osm_node_11806415039,Casements Bar,2
+39,conf_ovt_ovt_1e95167d-d41c-42dc-832d-e9db22e1e149_osm_osm_node_378440021,ABV,10
+39,conf_ovt_ovt_220c3bb9-d7e4-4416-ae0a-ea1e7d2fa3bd_osm_osm_node_9877742323,The Snug,3
+39,conf_ovt_ovt_2de34fd3-52ee-4749-9465-20fac5b1a608_osm_osm_node_3214153061,Wild Side West,3
+39,conf_ovt_ovt_3218e55a-c5c7-47d1-8fc5-8881b7d2ba60_osm_osm_node_7127196316,Midnight Sun,7
+39,conf_ovt_ovt_347a1358-bb68-487e-b23b-ee8821c5017e_osm_osm_node_281652933,Shotwell's Saloon,3
+39,conf_ovt_ovt_45b04702-6873-4eee-a3bc-cdae13166492_osm_osm_node_2624201225,Bar49,7
+39,conf_ovt_ovt_4ae190ef-8a35-428d-a073-7160f940429f_osm_osm_node_366696563,Belle Cora,3
+39,conf_ovt_ovt_4e5ece37-56a0-47cd-bd84-d692653eb015_osm_osm_node_2131702647,Homestead,4
+39,conf_ovt_ovt_5047024b-00b6-494f-918e-f32d9fa6614e_osm_osm_node_4030143560,Trick Dog,2
+39,conf_ovt_ovt_5f5567a1-2831-4fee-98d9-893e844c3102_osm_osm_node_1982439159,The Pig and Whistle,3
+39,conf_ovt_ovt_63c02b0c-38f0-44e9-a0cc-9bf0e8ddcc40_fsq_fsq_561d872a498e6af1a243e7a8,The Tree At Laurel And Euclid,2
+39,conf_ovt_ovt_701cbb28-1a70-4dc3-8038-449d857a45c5_osm_osm_way_287720563,The Riptide,6
+39,conf_ovt_ovt_717376f0-d182-474c-bc24-aa0fda7199bd_osm_osm_node_4071080789,The Sage & Drifter,2
+39,conf_ovt_ovt_788171a4-f610-4928-be38-83aef3e0f58a_osm_osm_node_5859927491,Radhaus,6
+39,conf_ovt_ovt_9cbccad8-27a3-4c77-8e33-ca91a2a29643_osm_osm_node_9603782969,The Pawn Shop,2
+39,conf_ovt_ovt_a68dc26b-b235-4faf-9d5d-f268d6fef4da_osm_osm_node_4030526218,Stoa,7
+39,conf_ovt_ovt_ae197641-6324-40ff-ad66-7075440967df_osm_osm_node_3642090340,Natoma Cabana,2
+39,conf_ovt_ovt_b5d64cb9-cc38-4ab5-8a45-99db08688e87_osm_osm_node_388205890,The Buena Vista,4
+39,conf_ovt_ovt_c6787c41-e339-4847-a607-364703e82e17_osm_osm_node_6698412416,The Detour,10
+39,conf_ovt_ovt_d268a6fc-4bcd-4bd1-81c8-508d63f97ed3_osm_osm_node_2963068433,The Buccaneer,2
+39,conf_ovt_ovt_e25a677e-21b3-4a71-ae9e-24f989585d30_osm_osm_node_4331553009,Ocean Ale House,3
+39,conf_ovt_ovt_e9f5fb53-098a-4435-9c30-743d63c42d2c_osm_osm_node_2624201223,Hi Tops San Francisco,10
+39,conf_ovt_ovt_e9ff8f0c-2db8-4fae-b32d-3c2a3692c6fc_osm_osm_node_61675193,Martuni's,10
+39,conf_ovt_ovt_f06c67ce-62d8-4a69-82fe-3a8bb0665d65_osm_osm_node_1914749996,Holy Water,2
+39,conf_ovt_ovt_f6e5584e-1bf7-4b74-8d91-1991c9e2efec_osm_osm_node_10635333073,True Laurel,4
+40,conf_ovt_ovt_09e5431d-df83-4946-911e-96cf9ba23a88_fsq_fsq_4d5ebeeb618aa0902931ede1,The Caviar Docks,10
+40,conf_ovt_ovt_6158d5ab-1865-4edf-bea6-e4fd5544c844_osm_osm_node_9538820439,Cafe Terminus,10
+40,conf_ovt_ovt_77d8ee72-a452-4cbd-8c7c-ca8184ac5698_osm_osm_way_1189071454,Tsar Nicoulai Caviar Café,10
+40,conf_ovt_ovt_f8044fc1-0730-4541-8f95-8c71bb2372bc_osm_osm_node_4129601492,The Treasury,10

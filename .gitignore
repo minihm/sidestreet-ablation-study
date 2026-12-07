@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------------------
+# Exclusions are BY LOCATION, not by file extension.
+#
+# Why: a blanket extension rule (e.g. `*.json`) combined with negation
+# entries (e.g. `!specs/keep.json`) fails silently. Git does not descend into
+# an excluded directory, so a negation for a path underneath one is never
+# evaluated and the file stays ignored with no error. Excluded content is
+# therefore confined to the named directories below; anything living outside
+# them is tracked regardless of its extension.
+#
+# To add an exclusion: add a DIRECTORY here and put the content in it.
+# Do not add `*.ext` rules, and do not rely on `!` negations.
+# ---------------------------------------------------------------------------
+
+# NOT excluded, deliberately: `derived/` holds the published answer sets that
+# the figures recompute from. It is named here only so a later pass does not
+# add it above on the assumption that derived data belongs with `data/`.
+
+# --- Data: inputs, corpora, fixtures, databases ---
+data/
+datasets/
+raw/
+corpora/
+fixtures/
+
+# --- Credentials and secrets ---
+secrets/
+credentials/
+# Named-file exception: dotenv files are conventionally placed at the repo
+# root rather than in a directory, so they are matched by name, not extension.
+.env
+.env.*
+
+# --- Screenshots and captured media ---
+screenshots/
+captures/
+recordings/
+
+# --- Raw outputs: run artifacts, traces, logs, intermediate results ---
+outputs/
+runs/
+results/
+traces/
+logs/
+artifacts/
+scratch/
+tmp/
+
+# --- Local tooling noise ---
+.DS_Store
+__pycache__/
+.venv/
+venv/
+node_modules/
+.claude/

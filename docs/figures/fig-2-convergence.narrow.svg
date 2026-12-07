@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="278" viewBox="0 0 320 278" role="img" aria-labelledby="fig2-narrow-t fig2-narrow-d">
+<title id="fig2-narrow-t">Venues a query can return, by number of identical runs</title>
+<desc id="fig2-narrow-d">Line chart of the mean number of venues a query can return after 1 to 10 identical runs, over 40 queries: 1 8.47, 2 10.44, 3 11.65, 4 12.51, 5 13.18, 6 13.72, 7 14.18, 8 14.59, 9 14.95, 10 15.28. One run reaches 55.5% of ten, and the curve is still rising at ten.</desc>
+<style>
+text{font-size:13px}
+text{font-family:var(--font-mono,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace)}
+.ink{fill:var(--ink,#1d1c1a)}
+.muted{fill:var(--ink-muted,#55524c)}
+.acc{fill:var(--accent,#8e3041)}
+.s-ink{stroke:var(--ink,#1d1c1a)}
+.s-muted{stroke:var(--ink-muted,#55524c)}
+.s-line{stroke:var(--line,#dfddd7)}
+.s-acc{stroke:var(--accent,#8e3041)}
+</style>
+<line x1="32" y1="224.0" x2="304" y2="224.0" class="s-line" stroke-width="1"/>
+<text x="24.0" y="228.5" class="muted" text-anchor="end">0</text>
+<line x1="32" y1="179.0" x2="304" y2="179.0" class="s-line" stroke-width="1"/>
+<text x="24.0" y="183.5" class="muted" text-anchor="end">4</text>
+<line x1="32" y1="134.0" x2="304" y2="134.0" class="s-line" stroke-width="1"/>
+<text x="24.0" y="138.5" class="muted" text-anchor="end">8</text>
+<line x1="32" y1="89.0" x2="304" y2="89.0" class="s-line" stroke-width="1"/>
+<text x="24.0" y="93.5" class="muted" text-anchor="end">12</text>
+<line x1="32" y1="44.0" x2="304" y2="44.0" class="s-line" stroke-width="1"/>
+<text x="24.0" y="48.5" class="muted" text-anchor="end">16</text>
+<text x="32.0" y="244.0" class="muted" text-anchor="middle">1</text>
+<text x="62.2" y="244.0" class="muted" text-anchor="middle">2</text>
+<text x="92.4" y="244.0" class="muted" text-anchor="middle">3</text>
+<text x="122.7" y="244.0" class="muted" text-anchor="middle">4</text>
+<text x="152.9" y="244.0" class="muted" text-anchor="middle">5</text>
+<text x="183.1" y="244.0" class="muted" text-anchor="middle">6</text>
+<text x="213.3" y="244.0" class="muted" text-anchor="middle">7</text>
+<text x="243.6" y="244.0" class="muted" text-anchor="middle">8</text>
+<text x="273.8" y="244.0" class="muted" text-anchor="middle">9</text>
+<text x="304.0" y="244.0" class="muted" text-anchor="middle">10</text>
+<text x="168.0" y="264.0" class="muted" text-anchor="middle">identical runs</text>
+<text x="8.0" y="16.0" class="muted">venues per query, mean of 40</text>
+<polyline points="32.0,128.7 62.2,106.5 92.4,92.9 122.7,83.2 152.9,75.8 183.1,69.6 213.3,64.4 243.6,59.9 273.8,55.8 304.0,52.2" fill="none" class="s-ink" stroke-width="1.5"/>
+<circle cx="32.0" cy="128.7" r="4.5" class="acc" data-emphasis="single run"><title>1 run: 8.47 venues per query, 55.5% of the 15.28 that ten runs reach</title></circle>
+<circle cx="62.2" cy="106.5" r="3.5" class="ink"><title>2 runs: 10.44 venues per query</title></circle>
+<circle cx="92.4" cy="92.9" r="3.5" class="ink"><title>3 runs: 11.65 venues per query</title></circle>
+<circle cx="122.7" cy="83.2" r="3.5" class="ink"><title>4 runs: 12.51 venues per query</title></circle>
+<circle cx="152.9" cy="75.8" r="3.5" class="ink"><title>5 runs: 13.18 venues per query</title></circle>
+<circle cx="183.1" cy="69.6" r="3.5" class="ink"><title>6 runs: 13.72 venues per query</title></circle>
+<circle cx="213.3" cy="64.4" r="3.5" class="ink"><title>7 runs: 14.18 venues per query</title></circle>
+<circle cx="243.6" cy="59.9" r="3.5" class="ink"><title>8 runs: 14.59 venues per query</title></circle>
+<circle cx="273.8" cy="55.8" r="3.5" class="ink"><title>9 runs: 14.95 venues per query</title></circle>
+<circle cx="304.0" cy="52.2" r="3.5" class="ink"><title>10 runs: 15.28 venues per query</title></circle>
+<text x="44.0" y="152.7" class="ink">1 run: 8.47, 55.5% of ten</text>
+<text x="304.0" y="40.2" class="ink" text-anchor="end">15.28</text>
+</svg>
