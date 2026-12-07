@@ -90,7 +90,7 @@ Unscored counts are reported alongside every arm and are never absorbed into noi
 
 **Of the venues the judge grades 4 or 5 under A0, the share unreachable under the arm.** Recall of good answers lost.
 
-Reported **both with and without** the 81 never-attempted venues, per the ruling on D. Those 81 are 1.4% of the queryable pool and are named by category in the body: 58 gyms and fitness centers, 11 libraries, 5 yoga studios, and a handful of climbing, pilates, live-music and coworking entries.
+Reported **both with and without** the 81 never-attempted venues, per the ruling on D. Those 81 are 1.4% of the queryable pool and are named by category in the body: 58 gyms and fitness centres, 11 libraries, 5 yoga studios, and a handful of climbing, pilates, live-music and coworking entries.
 
 Crossed against review count, content-unit count and cluster membership depth, to test whether loss concentrates in low-coverage venues.
 
@@ -113,7 +113,7 @@ Frozen at this commit. Changes after it are amendments with dated notes, never s
 
 ## 2. Budgets, both halves
 
-Per the standing rule in `COST_ACCOUNTING.md` (piece one's study repo, not published here): every cost figure states both halves or says which half it is.
+Per the standing rule in `COST_ACCOUNTING.md`: every cost figure states both halves or says which half it is.
 
 ### 2.1 Engine and judge
 
@@ -154,7 +154,7 @@ Carried into the piece rather than discovered in review.
 
 **Correlated error.** The judge is `claude-haiku-4-5-20251001`. So is the L1 parse, the evaluator, the venue-reasons pass, and `extract_atmosphere.py`, which produced the CF labels A1 filters on. Not the same family. The same model ID including snapshot date. The judge grades retrieval over labels it produced, against an intent it parsed. A stratified human spot-check on disagreements bounds it, and the limit goes in the body.
 
-**A1 reproduces rules, not the original model's behavior.** The `b0bc49e` prompt is byte-identical. The model executing it is not the model that executed it in July 2026. The substitute is the same model already present at every other stage, which is the strongest thing that can be said and is not the same as saying nothing changed.
+**A1 reproduces rules, not the original model's behaviour.** The `b0bc49e` prompt is byte-identical. The model executing it is not the model that executed it in July 2026. The substitute is the same model already present at every other stage, which is the strongest thing that can be said and is not the same as saying nothing changed.
 
 **A2 is a floor, and the infeasibility is the result.** The corpus the layered engine retrieves on is 4,682,278 tokens against a 200,000-token window, 23.4x over. A single pass on the representation the engine actually uses cannot be run at any price on any current model. A2 runs on the largest representation that fits.
 
@@ -171,133 +171,3 @@ Carried into the piece rather than discovered in review.
 ## 4. Amendment rule
 
 An input to this pre-registration changes only by an amendment appended to this file with a date and a reason. Never a silent edit. Sections 1.1 through 1.10 are the frozen set.
-
----
-
-## Amendments
-
-### 2026-09-25, amendment 1: A1 splits into A1a and A1b
-
-**Changes section 1.1, which said no arm is added after the freeze commit.** Made explicitly and dated, per section 4.
-
-**Reason.** M4 built A1 to the frozen definition and found the arm leaks. Across all 19 gated queries, 72 of 457 returned venues (15.8%) fail the CF gate they were filtered by, and 19 of 19 gated queries leak. Isolated to CNS-4 content-native pool expansion at `query_engine.py:972`, which injects venues that "didn't make the SQL pool (low CF, no structured category, skeleton entry)" so they "compete on equal terms". It is built to route around exactly this exclusion.
-
-CNS-4 did not exist at `b0bc49e`. It arrived in `df14bbef`, the next commit, which is also the commit that first cut the CF gates from 8 to 5. The frozen A1 is therefore a hybrid that never shipped. Full working in `M4_HALT.md`.
-
-**The change.**
-
-| Arm | Definition | Flags |
-|---|---|---|
-| A1a | Strict filter as frozen. CF gate applied, CNS-4 left on. A clean single-variable contrast against A0. | `STRICT_ARM=1` |
-| A1b | Faithful restoration. CF gate applied, CNS-4 skipped, since it post-dates the design being restored. | `STRICT_ARM=1 STRICT_ARM_NO_CNS=1` |
-
-Verified at the engine level, deterministic, same 19 gated queries:
-
-| Arm | Returned | Bypassing the gate |
-|---|---|---|
-| A1a | 457 | **72 (15.8%)** |
-| A1b | 472 | **0 (0.0%)** |
-
-A1b returns more venues, not fewer, because without CNS-4 injections the SQL pool fills those slots with venues that pass the gate.
-
-**Why an extra arm rather than a caveat.** The A1a versus A1b difference measures what content-native expansion buys against a filter built to exclude precisely the venues it rescues. The piece asks what each retrieval layer buys, so this pairing is a result rather than overhead. Reported as such in M9, not as a footnote on A1.
-
-**What this does not change.** Nothing else in section 1. The metric, the threshold, R, the pairing plan, the judge definition and the frozen context table are untouched. Arm count goes from 8 to 9, adding 5 runs at roughly $0.43 judge-side, inside the $40 ceiling and the $6 per-arm halt.
-
-### 2026-09-25, amendment 2: A3's definition was too narrow to be an ablation
-
-**Changes section 1.1's definition of A3.** Dated and recorded rather than silently reinterpreted.
-
-**Reason.** A3 was frozen as "`base_filters` at `query_engine.py:562` reduced to `is_queryable = TRUE`". Built exactly as written, it changed nothing: 0 of 4 test queries moved, Jaccard 1.00 against A0.
-
-The line-562 initialiser holds only `is_queryable` and a chain-name exclusion. **Twenty-three further constraints are appended after it**: entity_type, neighborhood, the East Bay exclusion, map bbox, michelin stars, late-night, budget, requires_bar, category exclusions and the rest. Reducing only the initialiser removes the chain-name list and nothing else.
-
-Running A3 as frozen would have produced "ablating the SQL hard filter changes nothing", which is false, and it would have been reported as a result.
-
-**The change.** A3 reduces the **final** filter list at `query_engine.py:861`, where `filters = list(base_filters)` is built, so the 23 later appends are discarded too. That is what "ablate the SQL hard filter" means.
-
-Verified, deterministic engine layer, on queries that actually carry SQL constraints:
-
-| Query | A0 | A3 | Jaccard |
-|---|---|---|---|
-| ramen places mission | 19 | 12 | 0.35 |
-| cocktail bars in soma | 10 | 10 | **0.00** |
-| museums in sf | 20 | 20 | 0.90 |
-| michelin dinner | 23 | 22 | 0.88 |
-
-The effect scales with how constrained the query is, which is the expected shape.
-
-**Note for M9.** The first version of this arm is itself worth a sentence in the piece. A plausible-looking ablation that removes one named line can be a no-op, and the only reason it was caught is that every arm was verified by output before being run rather than after.
-
-### 2026-09-25, amendment 3: A2 name resolution rule
-
-**Adds to section 1.7.** The freeze did not say how A2's free-text venue names map to catalog venues, which is a gap rather than a contradiction. Recorded here so the rule is fixed before the arm is scored.
-
-**Measured on the first full 40-query A2 run**, 182 names returned:
-
-| | n | share |
-|---|---|---|
-| exact catalog match | 156 | 85.7% |
-| full index line echoed back | 20 | 11.0% |
-| not in the catalog at all | 6 | 3.3% |
-
-**The rule.** Exact match is kept. A name that is a full index line (`NAME \| TYPE \| NEIGHBORHOOD \| RATING (N)`) is split at the first delimiter and re-checked, which recovers the 11.0%. Anything still unmatched is **dropped and counted**, reported as a per-arm covariate, never silently absorbed. That is the same treatment section 1.6 gives unscored queries, for the same reason.
-
-**The 3.3% is a finding about the arm, not noise to clean up.** The invented names were `Cafe Trieste`, `The Saloon`, `The Slanted Door`, `Vespertine`, `Golden Gate Park` and `Tartine Bakery & Cafe`. The last is a name-variant of a real catalog entry (`Tartine Bakery`), so genuine invention is at or below 3.3%. A single pass handed the entire catalog still returns venues that are not in it, at a low but nonzero rate, and that goes in the piece as a property of the floor arm.
-
-**Cost, measured rather than projected:** one full 40-query A2 run is **$0.5285** (5.15M cache-read tokens, zero cache writes on a warm prefix). Five runs is about $2.64, inside the $6 per-arm halt.
-
-### 2026-09-28, amendment 4: events, and the primary/secondary split
-
-**Changes section 1.7.** It defined the metric over venues and did not say what happens to the event records the harness returns.
-
-**The primary figure is venues only**, matching 1.7 as written: items carrying a `conflated_id` that resolves in `venue_profiles`.
-
-**The secondary figure additionally counts event records, with the count stated** per arm and per query.
-
-**If the two diverge materially that is a result, not a reporting choice.** Seven of the 40 queries are event or timing queries, and the engine returns a class of result the frozen metric does not measure. That gets named in the piece rather than absorbed.
-
-### What the event records actually are
-
-Established while building the fix, and worse than first described:
-
-- The `events` array in the response is **always empty** on this path. The engine does not use it.
-- Event records arrive **inside `results`**, with `conflated_id = None` and no `google_primary_type`.
-- **On event queries they are the majority.** Measured on the pilot: `live music tonight` 15 of 20 results, `what to do in sf this weekend` 14 of 19, `comedy shows sf this weekend` 4 of 16, `free events sf` 4 of 9, `cocktail bars in soma` 0 of 5.
-
-So the provisional M8 table was diluted by up to 75% on the affected queries, not marginally.
-
-### Two consequences to state
-
-**The secondary figure is weaker than the primary.** Event records have no stable identifier, only a name, so the secondary figure carries the name-collision risk that ids remove from the primary. Their names are at least untruncated, since the id line emits full names.
-
-**Event records duplicate within a result set**, for example `<comedian name A> ; <comedian name A>` and `<comedian name B> ; <comedian name B>` in one pilot query. The in-set duplication defect is not confined to venues.
-
-### Instrumentation added
-
-`scripts/eval_v27.py` now emits two machine-readable lines per query:
-
-- `@VIDS` the resolvable venue ids, unambiguous and untruncated
-- `@NOID n=<k> of <total> | <names>` the entries with no id, **counted and named, never dropped**
-
-The first version of that line filtered empty ids out, which would have made every event record vanish with no count. That is the same silent-skip defect this study is about, written into the fix for it, and caught only because the pilot printed an `@EIDS` line that was empty when it should not have been.
-
-### 2026-10-05, amendment 5: section 1.4's convergence figures were computed on the defective identifier
-
-**Changes nothing in sections 1.1 through 1.10. Section 1.4 is left exactly as written.** This amendment records that two figures inside it are wrong and what they are, per section 4, which forbids silent edits.
-
-**Reason.** Section 1.4 reports the union-size series as 4.75, 6.10, 6.83, 7.28, 8.12, 8.62, 9.00, 9.25, 10.03, 10.10 and single-run capture as 47.0%. Those were measured in M2, before the identifier fix, on answer sets keyed on venue name. The name-collision and truncation findings establish that name-keyed sets collapse distinct venues and must not be read as approximately right. The series is subject to exactly that defect.
-
-**Recomputed on the final id-keyed runs**, same 40 queries, same arm, same majority rule:
-
-| | series | single-run capture |
-|---|---|---|
-| section 1.4, name-keyed | 4.75 to 10.10 | 47.0% |
-| recomputed, id-keyed, runs in directory order | 8.55 to 15.28 | 56.0% |
-| recomputed, id-keyed, averaged over all subsets | **8.47 to 15.28** | **55.5%** |
-
-The direction holds and the magnitude moves 9 points. Both versions support what 1.4 uses the series for, which is that the union does not converge and is therefore not the answer set, so no frozen decision rests on the wrong figure. **The threshold in 1.5 is unaffected**: it was calibrated on split-half Jaccard of the majority-rule set, not on the union series, and the majority rule is what 1.4 fixed as the answer set.
-
-**The middle row of that table was itself wrong, and is kept for the same reason this amendment exists.** Growing the union one run at a time in directory order makes the first point whichever run happened to be first. The bottom row averages over every subset of a given size and does not depend on order. See finding 26.
-
-**The amendment exists because the figure was published in the piece before it was checked.** It was carried from 1.4 into the draft as the headline, where it stood as the study's most-quoted number for the length of one draft, in a piece whose own central finding is that a measurement on a defective identifier should not be trusted to be close.

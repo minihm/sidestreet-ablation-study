@@ -34,11 +34,20 @@ Anyone evaluating a nondeterministic retrieval system on one pass is measuring a
 
 ## Pre-registration
 
-The study was pre-registered at commit 373c881f3c0fbcc93d2ad96b60367ad5509a14f9 on 2026-09-25 (UTC) in the development repository, which stays private and is available on request. docs/FREEZE.md is included byte for byte; its references to internal planning files point at documents not included here.
+docs/FREEZE.md is the pre-registration as committed on 2026-09-25 at commit 373c881 in the private development repository, included byte for byte. docs/FREEZE_AMENDED.md is the same file with its 5 dated amendments and the edits of 2026-10-05, which changed:
+
+- Amendments 1 to 3 (2026-09-25): A1 split into A1a and A1b; A3 redefined to reduce the final filter list; a name resolution rule added for A2.
+- Amendment 4 (2026-09-28): the metric's primary figure counts venues only, with a secondary figure that adds event records.
+- Amendment 5 (2026-10-05): the convergence figures in section 1.4 recomputed on the corrected identifier, with no rule changed; its table was corrected the same day.
+- Section 1.7: "centres" became "centers".
+- Section 2: the reference to `COST_ACCOUNTING.md` gained "(piece one's study repo, not published here)".
+- Section 3: "behaviour" became "behavior".
+
+Its references to internal planning files point at documents not included here.
 
 Frozen in advance: the nine-arm set, the strict arm's context assignment as a resolved table, what counts as a good answer, the stability gate at mean split-half Jaccard 0.70 and median 0.90, runs per arm, the pairing plan, the analysis code, and the cost ceiling.
 
-**Five amendments are appended to that file, each dated with its reason. Two record that arms specified in the freeze would not have measured what they claimed, and one records that a figure inside the freeze was computed on the defective identifier and had to be recomputed after it had already been published as this study's headline.** That is the strongest evidence here that the pre-registration was real rather than ceremonial: a freeze that is never amended proves nothing about whether anyone was checking it. One arm leaked 15.8% of venues through a code path introduced one commit after the filter it was restoring. Another was a no-op as specified. Both were caught by verifying each arm's output before running it, and neither would have been caught by a passing test.
+**Five amendments are appended in docs/FREEZE_AMENDED.md, each dated with its reason. Two record that arms specified in the freeze would not have measured what they claimed, and one records that a figure inside the freeze was computed on the defective identifier and had to be recomputed after it had already been published as this study's headline.** That is the strongest evidence here that the pre-registration was real rather than ceremonial: a freeze that is never amended proves nothing about whether anyone was checking it. One arm leaked 15.8% of venues through a code path introduced one commit after the filter it was restoring. Another was a no-op as specified. Both were caught by verifying each arm's output before running it, and neither would have been caught by a passing test.
 
 **The gate held against the result the study most wanted.** One arm failed it on a median of 0.867 against a 0.90 bar and was excluded from comparison rather than reported with a caveat, so the coverage figure that pairing was built to measure is not in this study, and the determinism finding it produced instead is.
 
@@ -47,7 +56,7 @@ Frozen in advance: the nine-arm set, the strict arm's context assignment as a re
 | | |
 |---|---|
 | **The piece** | `docs/PIECE_TWO_DRAFT.md` |
-| **The pre-registration** | `docs/FREEZE.md` |
+| **The pre-registration** | `docs/FREEZE.md`, and `docs/FREEZE_AMENDED.md` with its amendments |
 | **All 28 findings** | `docs/FINDINGS.md` |
 | **Halts, with what each one cost** | `docs/M4_HALT.md`, `docs/M8_COST_HALT.md`, `docs/M8_PROVISIONAL.md` |
 | **Analysis code, the assertion suite, and the frozen context table** | `specs/`, which holds working code rather than module specifications |
